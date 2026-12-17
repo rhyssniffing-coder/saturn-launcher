@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Saturn
+Comment=Minecraft: Java Edition 26.3, rewritten in Rust
+Exec=saturn-client
+Icon=saturn
+Terminal=false
+Categories=Game;
+StartupWMClass=saturn
+NoDisplay=true

@@ -1,0 +1,8 @@
+id = "saturn_sodium"
+name = "Sodium (Rust Edition)"
+version = "1.0.0"
+description = "Next-generation modern rendering engine & optimization suite for Saturn. Advanced occlusion culling, parallel chunk meshing, compact vertex buffers, and optimized memory allocation for maximum FPS."
+authors = ["Saturn / Sodium Team"]
+api = "0.2"
+side = "client"
+capabilities = ["registries", "render", "culling"]

@@ -1,0 +1,8 @@
+id = "saturn_theme_credits"
+name = "Saturn theme: records"
+version = "1.0.0"
+description = "Wears the launcher's Saturn skin inside the game: the void, charcoal plates, silver text and one cold-blue accent. Turn it off on Options > Mods for vanilla's look."
+authors = ["Saturn"]
+api = "0.2"
+side = "client"
+capabilities = ["registries"]

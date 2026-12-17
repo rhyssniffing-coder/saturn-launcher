@@ -1,0 +1,8 @@
+id = "saturn_client"
+name = "Saturn Client"
+version = "1.0.0"
+description = "In-game utility module suite for Saturn. Combat, Movement, Render, Player, and World modules."
+authors = ["Saturn"]
+api = "0.2"
+side = "client"
+capabilities = ["registries", "gui"]

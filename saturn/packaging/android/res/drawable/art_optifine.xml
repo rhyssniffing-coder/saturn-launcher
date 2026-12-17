@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- OptiFine: an aperture, the iris of a lens opening on a centre point. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="3"
+        android:pathData="M24,6 A18,18 0 1,1 23.9,6 Z" />
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#99FFFFFF"
+        android:strokeWidth="2.5"
+        android:pathData="M24,13 L33,20 M33,20 L29,32 M29,32 L16,31 M16,31 L14,18 M14,18 L24,13" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M24,20 A4,4 0 1,1 23.9,20 Z" />
+</vector>

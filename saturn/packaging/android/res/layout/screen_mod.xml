@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  One mod: what it is, what can be done to the file here, and every version
+  Modrinth publishes. Compatible versions carry the accent; the one installed is
+  the row on the plate.
+-->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/shadow_black">
+
+    <dev.saturn.client.ShadowBackdrop
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fitsSystemWindows="true"
+        android:orientation="vertical">
+
+        <include layout="@layout/bar" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingStart="@dimen/pad"
+            android:paddingTop="@dimen/pad_small"
+            android:paddingEnd="@dimen/pad">
+
+            <TextView
+                android:id="@+id/mod_meta"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:letterSpacing="0.04"
+                android:textColor="@color/shadow_faint"
+                android:textSize="@dimen/text_small" />
+
+            <TextView
+                android:id="@+id/mod_note"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="2dp"
+                android:textColor="@color/shadow_mist"
+                android:textSize="13sp" />
+
+            <LinearLayout
+                android:id="@+id/mod_actions"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:id="@+id/mod_toggle"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/flat_chip"
+                    android:gravity="center"
+                    android:minHeight="36dp"
+                    android:paddingStart="13dp"
+                    android:paddingEnd="13dp"
+                    android:text="Disable"
+                    android:textColor="@color/shadow_silver"
+                    android:textSize="12sp" />
+
+                <TextView
+                    android:id="@+id/mod_delete"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="7dp"
+                    android:background="@drawable/flat_chip"
+                    android:gravity="center"
+                    android:minHeight="36dp"
+                    android:paddingStart="13dp"
+                    android:paddingEnd="13dp"
+                    android:text="Delete"
+                    android:textColor="@color/shadow_faint"
+                    android:textSize="12sp" />
+
+                <TextView
+                    android:id="@+id/mod_check"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="7dp"
+                    android:background="@drawable/flat_chip"
+                    android:gravity="center"
+                    android:minHeight="36dp"
+                    android:paddingStart="13dp"
+                    android:paddingEnd="13dp"
+                    android:text="Check updates"
+                    android:textColor="@color/shadow_accent"
+                    android:textSize="12sp" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1">
+
+            <ListView
+                android:id="@+id/mod_versions"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:clipToPadding="false"
+                android:divider="@color/shadow_rule"
+                android:dividerHeight="1dp"
+                android:paddingStart="@dimen/pad"
+                android:paddingTop="@dimen/pad_small"
+                android:paddingEnd="@dimen/pad"
+                android:paddingBottom="@dimen/pad"
+                android:scrollbars="none" />
+
+            <TextView
+                android:id="@+id/mod_status"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:gravity="center"
+                android:lineSpacingExtra="2dp"
+                android:padding="@dimen/pad"
+                android:textColor="@color/shadow_faint"
+                android:textSize="13sp"
+                android:visibility="gone" />
+        </FrameLayout>
+    </LinearLayout>
+</FrameLayout>

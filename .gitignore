@@ -1,0 +1,12 @@
+/target/
+**/target/
+.saturn-cache/
+.tools/
+.local/
+dist/
+*.jar
+*.class
+*.jfr
+*.hprof
+scratch-shot/
+target-next/

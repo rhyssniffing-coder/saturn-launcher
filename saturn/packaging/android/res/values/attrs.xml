@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+      A backdrop drawn in a layout is built by the (Context, AttributeSet) constructor, so
+      the kind of shadow it should paint has to arrive as an attribute rather than as a
+      second argument.
+    -->
+    <declare-styleable name="ShadowBackdrop">
+        <attr name="backdropKind" format="enum">
+            <enum name="page" value="0" />
+            <enum name="sidebar" value="1" />
+        </attr>
+    </declare-styleable>
+</resources>

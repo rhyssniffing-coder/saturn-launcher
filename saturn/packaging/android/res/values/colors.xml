@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  SATURN: the desktop launcher's own neutrals, used here without deepening. A page
+  of #131416, the sidebar a step darker, surfaces and raised plates above it,
+  hairline rules, and one cold silver-blue accent used sparingly. Depth comes from
+  those layers and 1dp rules, not from gradients or shadows.
+-->
+<resources>
+    <color name="shadow_black">#131416</color>
+    <color name="shadow_void">#0F1012</color>
+    <color name="shadow_charcoal">#191B1E</color>
+    <color name="shadow_panel">#191B1E</color>
+    <color name="shadow_slate">#212327</color>
+    <color name="shadow_rule">#2D3034</color>
+
+    <color name="shadow_silver">#E5E8EA</color>
+    <color name="shadow_mist">#969CA3</color>
+    <color name="shadow_faint">#6C737C</color>
+
+    <color name="shadow_accent">#9DB8C3</color>
+    <color name="shadow_accent_deep">#7E99A4</color>
+    <color name="shadow_glow">#339DB8C3</color>
+
+    <color name="shadow_good">#9DB6A1</color>
+    <color name="shadow_warn">#CAB185</color>
+    <color name="shadow_bad">#D88F8E</color>
+    <!-- The page behind the sidebar, dark enough to push the sidebar forward. -->
+    <color name="shadow_scrim">#99000000</color>
+
+    <!-- The names the older screens were built with. They resolve to the same
+         palette, so a bar or a row that still says saturn_silver is not a shade
+         out of place. -->
+    <color name="saturn_void">#0F1012</color>
+    <color name="saturn_silver">#E5E8EA</color>
+    <color name="saturn_panel">#191B1E</color>
+    <color name="saturn_slate">#212327</color>
+    <color name="saturn_mist">#969CA3</color>
+    <color name="saturn_faint">#6C737C</color>
+    <color name="saturn_rule">#2D3034</color>
+    <color name="saturn_accent">#9DB8C3</color>
+    <color name="saturn_accent_press">#7E99A4</color>
+    <color name="saturn_good">#9DB6A1</color>
+    <color name="saturn_bad">#D88F8E</color>
+    <color name="saturn_scrim">#99000000</color>
+</resources>

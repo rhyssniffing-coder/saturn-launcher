@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Saturn</string>
+    <string name="play">PLAY</string>
+    <string name="close">Close</string>
+    <string name="back">Back</string>
+    <string name="stop">STOP</string>
+
+    <string name="label_version">Version</string>
+    <string name="label_instance">Profile</string>
+    <string name="label_account">Account</string>
+
+    <string name="menu_controls">Touch controls</string>
+    <string name="menu_versions">Versions</string>
+    <string name="menu_files">File manager</string>
+</resources>

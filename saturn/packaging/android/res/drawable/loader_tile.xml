@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  The square a loader's mark sits in: one step lighter than the card behind it, and
+  rimmed so a glyph drawn in white never merges into the page. The card tints the
+  rim to its own loader's colour when it binds.
+-->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <solid android:color="@color/shadow_slate" />
+    <stroke android:width="1dp" android:color="@color/shadow_rule" />
+    <corners android:radius="10dp" />
+</shape>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The short accent bar that says which version in the column is the one chosen. -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
+    <solid android:color="@color/shadow_accent" />
+    <corners android:radius="2dp" />
+</shape>

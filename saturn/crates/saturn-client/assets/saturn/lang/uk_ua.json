@@ -1,0 +1,18 @@
+{
+  "saturn.options.controller": "Геймпад",
+  "saturn.options.vibration": "Вібрація",
+  "saturn.options.adaptive_triggers": "Адаптивні тригери",
+  "saturn.options.lightbar": "Світлова панель",
+  "saturn.options.look_sensitivity": "Чутливість огляду",
+  "saturn.options.invert_x": "Інвертувати огляд по X",
+  "saturn.options.invert_y": "Інвертувати огляд по Y",
+  "saturn.options.sneak_button": "Кнопка присідання",
+  "saturn.options.move_deadzone": "Мертва зона руху",
+  "saturn.options.look_deadzone": "Мертва зона огляду",
+  "saturn.options.button_glyphs": "Значки кнопок",
+  "saturn.options.menu_navigation": "Навігація в меню",
+  "saturn.options.on_screen_keyboard": "Екранна клавіатура",
+  "saturn.multiplayer.finding_friend": "Шукаємо світ друга…",
+  "saturn.loading.opening_world": "Відкриття світу",
+  "saturn.loading.cancelling_world": "Скасування"
+}

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  A choice that also has a picture. The word alone made every chip in the launcher look
+  like the same grey button, and the whole point of the mark is that you can find the
+  section you meant without reading.
+-->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="36dp"
+    android:layout_marginEnd="5dp"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:paddingStart="10dp"
+    android:paddingEnd="11dp">
+
+    <ImageView
+        android:id="@+id/chip_mark"
+        android:layout_width="14dp"
+        android:layout_height="14dp"
+        android:contentDescription="@null"
+        android:scaleType="fitCenter" />
+
+    <TextView
+        android:id="@+id/chip_label"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="6dp"
+        android:letterSpacing="0.05"
+        android:maxLines="1"
+        android:textAllCaps="true"
+        android:textSize="11sp" />
+</LinearLayout>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  The plate behind the destination you are on. The desktop launcher draws it as a
+  softly rounded rectangle, not a capsule, so the bar keeps the page's geometry.
+-->
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
+    <solid android:color="@color/shadow_slate" />
+    <corners android:radius="8dp" />
+</shape>

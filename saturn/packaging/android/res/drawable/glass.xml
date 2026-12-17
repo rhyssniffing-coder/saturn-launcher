@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Crystal glass. The look comes from four things stacked, not one:
+
+  a translucent body, so the moving shadow behind the panel shows through and the panel
+  reads as being made of something; a top-to-bottom wash that is brighter at the top,
+  because light falls from above; a hairline rim that keeps a dark panel on a dark page
+  from vanishing; and a single bright edge along the top, which is the line that says
+  "this has a surface" and is the whole reason frosted glass reads as glass at all.
+
+  The body is translucent rather than a blurred copy of what is behind it. A real backdrop
+  blur needs RenderEffect, which is Android 12 and later, and this launcher runs on 10; and
+  the thing behind these panels is already a soft moving gradient, so the blur would be
+  blurring something with no detail in it. The wash and the top edge do the work instead,
+  and they cost nothing on a slow phone.
+-->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="270"
+                android:startColor="#14171A20"
+                android:centerColor="#0F0E1014"
+                android:endColor="#0B070809" />
+            <corners android:radius="18dp" />
+        </shape>
+    </item>
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="@android:color/transparent" />
+            <stroke android:width="1dp" android:color="#1FFFFFFF" />
+            <corners android:radius="18dp" />
+        </shape>
+    </item>
+    <!-- The lit top edge, inset so it does not run around the corners. -->
+    <item
+        android:left="14dp"
+        android:right="14dp"
+        android:bottom="-2dp"
+        android:top="0dp">
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="270"
+                android:startColor="#2BFFFFFF"
+                android:endColor="#00FFFFFF" />
+            <size android:height="2dp" />
+        </shape>
+    </item>
+</layer-list>

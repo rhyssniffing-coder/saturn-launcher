@@ -1,0 +1,18 @@
+{
+  "saturn.options.controller": "Kontroler",
+  "saturn.options.vibration": "Wibracje",
+  "saturn.options.adaptive_triggers": "Adaptacyjne spusty",
+  "saturn.options.lightbar": "Pasek świetlny",
+  "saturn.options.look_sensitivity": "Czułość rozglądania",
+  "saturn.options.invert_x": "Odwróć oś X rozglądania",
+  "saturn.options.invert_y": "Odwróć oś Y rozglądania",
+  "saturn.options.sneak_button": "Przycisk skradania",
+  "saturn.options.move_deadzone": "Martwa strefa ruchu",
+  "saturn.options.look_deadzone": "Martwa strefa rozglądania",
+  "saturn.options.button_glyphs": "Symbole przycisków",
+  "saturn.options.menu_navigation": "Nawigacja po menu",
+  "saturn.options.on_screen_keyboard": "Klawiatura ekranowa",
+  "saturn.multiplayer.finding_friend": "Szukanie świata znajomego…",
+  "saturn.loading.opening_world": "Otwieranie świata",
+  "saturn.loading.cancelling_world": "Anulowanie"
+}

@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Saturn on Android is two activities in one APK.
+
+  `MainActivity` is Java: the launcher's front screen, the settings and the file
+  screens, built from Android's own widgets so the rows are the height a thumb
+  expects. `android.app.NativeActivity` is the game: it loads
+  libsaturn_client_android.so and knows nothing about Java. The first starts the
+  second, and the only message between them is `files/env.txt`, which the game
+  reads before it opens a window.
+
+  hasCode is no longer false, because there is code now. The game's activity is
+  still the platform's own class, so the engine needs nothing from the dex.
+-->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+          package="dev.saturn.client"
+          android:versionCode="3"
+          android:versionName="0.1.0">
+
+    <!--
+      The floor is what the binary is actually linked against, not the oldest
+      number that compiles: `libsaturn_client_android.so` carries a hard DT_NEEDED
+      for libaaudio.so, so a 21 device would be offered an app it cannot load.
+    -->
+    <uses-sdk android:minSdkVersion="29" android:targetSdkVersion="34"/>
+
+    <!-- The renderer asks wgpu for Vulkan first and falls back to GLES 3.1. -->
+    <uses-feature android:glEsVersion="0x00030001" android:required="false"/>
+    <uses-feature android:name="android.hardware.vulkan.version" android:required="false"/>
+    <uses-feature android:name="android.hardware.touchscreen" android:required="true"/>
+    <uses-feature android:name="android.hardware.gamepad" android:required="false"/>
+
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <!-- The self-update hands the downloaded APK to PackageInstaller. -->
+    <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES"/>
+    <!--
+      Only to ask whether the network in use counts the bytes, before a 600 MB download
+      starts on it. It is the permission that lets an app read its own connectivity, and
+      nothing here reads anything else with it.
+    -->
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+    <!--
+      No storage permissions: the game writes only its own
+      Android/data/dev.saturn.client/files, which has needed no permission since
+      API 19, and nothing asks for these at runtime.
+    -->
+    <!--
+      Which other apps this one is allowed to see. From Android 11 an app asking about a
+      package it has not named here is told it does not exist, so the Java-launcher lookup
+      in JavaRunners would silently find nothing on every device. These are the launcher
+      ids it asks about, and nothing more: QUERY_ALL_PACKAGES would let this app read the
+      whole installed list to answer one question, and it is not that kind of launcher.
+    -->
+    <queries>
+        <package android:name="net.kdt.pojavlaunch"/>
+        <package android:name="com.movtery.zalithlauncher.v2"/>
+        <package android:name="com.movtery.zalithlauncher"/>
+        <package android:name="com.zalith.launcher"/>
+        <package android:name="com.zalithart.launcher"/>
+        <package android:name="com.foldcraft.launcher"/>
+        <package android:name="org.pojavlauncher"/>
+    </queries>
+
+    <application
+        android:label="Saturn"
+        android:icon="@mipmap/ic_launcher"
+        android:allowBackup="false"
+        android:theme="@style/Saturn.Launcher"
+        android:extractNativeLibs="true">
+
+        <!-- The screen you land on. Portrait, because it is read top to bottom. -->
+        <activity
+            android:name=".MainActivity"
+            android:label="Saturn"
+            android:exported="true"
+            android:screenOrientation="sensorLandscape"
+            android:theme="@style/Saturn.Launcher"
+            android:windowSoftInputMode="adjustNothing"
+            android:configChanges="orientation|keyboardHidden|screenSize|screenLayout|density|uiMode">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name=".VersionsActivity"
+            android:label="@string/menu_versions"
+            android:exported="false"
+            android:screenOrientation="sensorLandscape"
+            android:theme="@style/Saturn.Launcher"
+            android:configChanges="orientation|keyboardHidden|screenSize|screenLayout|density|uiMode"/>
+
+        <activity
+            android:name=".FilesActivity"
+            android:label="@string/menu_files"
+            android:exported="false"
+            android:screenOrientation="sensorLandscape"
+            android:theme="@style/Saturn.Launcher"
+            android:configChanges="orientation|keyboardHidden|screenSize|screenLayout|density|uiMode"/>
+
+        <!--
+          The control editor, sideways: the game is played in landscape with two
+          thumbs, so the screen that arranges its buttons is the same shape as the
+          game and shows the same positions.
+        -->
+        <activity
+            android:name=".ControlsActivity"
+            android:label="@string/menu_controls"
+            android:exported="false"
+            android:screenOrientation="sensorLandscape"
+            android:theme="@style/Saturn.Launcher"
+            android:configChanges="orientation|keyboardHidden|screenSize|screenLayout|density|uiMode"/>
+
+        <!--
+          The game. No intent filter: it is started by the launcher, and the icon
+          on the home screen belongs to the launcher, not to a bare renderer.
+          Still exported, so `adb shell am start` can bring it up on its own when
+          the launcher is the thing being tested.
+        -->        <activity
+            android:name="android.app.NativeActivity"
+            android:label="Saturn"
+            android:exported="true"
+            android:immersive="true"
+            android:resizeableActivity="false"
+            android:screenOrientation="sensorLandscape"
+            android:theme="@style/Saturn"
+            android:configChanges="orientation|keyboardHidden|keyboard|screenSize|screenLayout|density|uiMode|navigation|touchscreen|locale|layoutDirection|fontScale">
+
+            <meta-data android:name="android.app.lib_name" android:value="saturn_client_android"/>
+        </activity>
+    </application>
+</manifest>

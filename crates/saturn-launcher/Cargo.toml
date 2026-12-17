@@ -1,0 +1,61 @@
+[package]
+name = "saturn-launcher"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Saturn: a lightweight native Minecraft launcher"
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+reqwest = { version = "0.12", default-features = false, features = ["blocking", "json", "rustls-tls"] }
+# Delta updates: a release ships a gzip-compressed patch so the launcher
+# downloads only changes; identical binary regions compress away.
+bsdiff = "0.2"
+flate2 = "1"
+md-5 = "0.10"
+sha1 = "0.10"
+sha2 = "0.10"
+# Resource preparation is native Rust; no external Python or manual path setup.
+saturn-prepare = { path = "../../saturn/crates/saturn-prepare" }
+thiserror = "2"
+dirs = "6"
+zip = { version = "2", default-features = false, features = ["deflate"] }
+# One native renderer; no WebView, background browser, or unused wgpu stack.
+eframe = { version = "0.37", default-features = false, features = ["glow", "default_fonts", "links", "clipboard", "x11", "wayland"] }
+egui = "0.37"
+image = { version = "0.25", default-features = false, features = ["png", "jpeg", "webp", "gif"] }
+
+[build-dependencies]
+serde_json = "1"
+sha2 = "0.10"
+zip = { version = "2", default-features = false, features = ["deflate"] }
+
+[target.'cfg(windows)'.build-dependencies]
+winresource = "0.1"
+
+# Native pack import pickers. Keep the dialog dependency Windows-only; the
+# launcher is shipped for Windows and other targets fall back to opening the
+# profile folder.
+[target.'cfg(windows)'.dependencies]
+rfd = "0.15"
+
+[lib]
+name = "saturn_launcher"
+path = "src/lib.rs"
+
+[[bin]]
+name = "saturn-launcher"
+path = "src/gui.rs"
+
+[[bin]]
+name = "saturn"
+path = "src/main.rs"
+
+[[bin]]
+name = "saturn-setup"
+path = "src/setup.rs"
+
+[[bin]]
+name = "saturn-patch"
+path = "src/make_patch.rs"

@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  One version in the front screen's left column: its loader, its name and the two
+  facts that tell it apart from another. The chosen one sits on a raised plate with a
+  short accent bar at its edge, the way the desktop sidebar marks the profile in use.
+-->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="52dp"
+    android:layout_marginBottom="2dp"
+    android:background="@drawable/side_item"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:paddingStart="9dp"
+    android:paddingEnd="9dp">
+
+    <View
+        android:id="@+id/side_mark"
+        android:layout_width="3dp"
+        android:layout_height="22dp"
+        android:background="@drawable/side_accent"
+        android:visibility="invisible" />
+
+    <ImageView
+        android:id="@+id/side_art"
+        android:layout_width="22dp"
+        android:layout_height="22dp"
+        android:layout_marginStart="3dp"
+        android:contentDescription="@null"
+        android:scaleType="fitCenter" />
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="10dp"
+        android:layout_weight="1"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/side_title"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:textColor="@color/shadow_silver"
+            android:textSize="14sp" />
+
+        <TextView
+            android:id="@+id/side_detail"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="1dp"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:textColor="@color/shadow_faint"
+            android:textSize="11sp" />
+    </LinearLayout>
+</LinearLayout>

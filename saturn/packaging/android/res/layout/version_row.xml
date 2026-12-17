@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  One version on the picker's second pane. The same shape as every other row in the
+  launcher, with one thing added: the thin bar under the detail, which is the only
+  honest way to show that a download is moving rather than merely claimed to be.
+-->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="?android:attr/selectableItemBackground"
+    android:gravity="center_vertical"
+    android:minHeight="@dimen/row_h"
+    android:orientation="horizontal"
+    android:paddingStart="@dimen/play_side"
+    android:paddingEnd="@dimen/play_side">
+
+    <ImageView
+        android:id="@+id/row_mark"
+        android:layout_width="@dimen/picker_icon"
+        android:layout_height="@dimen/picker_icon"
+        android:contentDescription="@null"
+        android:scaleType="fitCenter" />
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/menu_icon_gap"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:paddingTop="10dp"
+        android:paddingBottom="10dp">
+
+        <TextView
+            android:id="@+id/row_title"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:textColor="@color/shadow_silver"
+            android:textSize="@dimen/text_row" />
+
+        <TextView
+            android:id="@+id/row_detail"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:ellipsize="end"
+            android:maxLines="2"
+            android:textColor="@color/shadow_mist"
+            android:textSize="@dimen/text_small" />
+
+        <ProgressBar
+            android:id="@+id/row_progress"
+            style="?android:attr/progressBarStyleHorizontal"
+            android:layout_width="match_parent"
+            android:layout_height="3dp"
+            android:layout_marginTop="6dp"
+            android:max="100"
+            android:progressTint="@color/shadow_accent"
+            android:visibility="gone" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/row_state"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/pad_small"
+        android:letterSpacing="0.08"
+        android:textColor="@color/shadow_accent"
+        android:textSize="@dimen/text_small" />
+</LinearLayout>

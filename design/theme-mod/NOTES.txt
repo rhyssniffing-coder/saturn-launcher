@@ -1,0 +1,15 @@
+// Design notes for task #19, the Saturn theme mod. See README.md in this folder.
+//
+// tools/
+//   sizes.mjs   — the vanilla sprite sizes the packs are baked to
+//   bake.mjs    — writes every PNG of the six packs, from the palette
+//   check.mjs   — proves each baked sprite dresses a sprite vanilla really has
+//   packs/      — the six mod folders (each a `saturn-mod.toml` + `assets/`)
+//   install/    — what goes into the instance (`saturn-mods.txt`)
+//   shots/      — the screenshots that were read back as evidence
+//
+// Engine hooks (one place each, no `if is_theme` in the draw calls):
+//   saturn/crates/saturn-theme/src/eclipse.rs            the palette and the switch
+//   saturn/crates/saturn-client-render/src/hud.rs        which texture + wear + text + selection
+//   saturn/crates/saturn-client-render/src/gfx/panorama.rs  which sky
+//   saturn/crates/saturn-client/src/title.rs             the splash's colour

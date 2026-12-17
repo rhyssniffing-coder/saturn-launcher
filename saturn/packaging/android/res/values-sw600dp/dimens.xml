@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Only what changes on a wide screen. From 600dp across there is room for the versions
+  column at the width the desktop sidebar uses, so it grows to match it.
+-->
+<resources>
+    <dimen name="home_side_w">248dp</dimen>
+</resources>

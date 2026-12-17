@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  The block the desktop launcher draws when a prepared install has no pack.png:
+  a grass block in three faces. An installed Minecraft version shows its own
+  pack.png instead, which is the same picture the desktop reads.
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <path
+        android:fillColor="#FF769B57"
+        android:pathData="M24,4 L43,14 L24,24 L5,14 Z" />
+    <path
+        android:fillColor="#FF6F5034"
+        android:pathData="M5,14 L24,24 L24,44 L5,34 Z" />
+    <path
+        android:fillColor="#FF534130"
+        android:pathData="M24,24 L43,14 L43,34 L24,44 Z" />
+</vector>

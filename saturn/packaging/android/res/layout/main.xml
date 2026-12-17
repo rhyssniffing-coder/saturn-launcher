@@ -1,0 +1,465 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  The launcher.
+
+  A bar along the top: back and the name at one end, the destinations at the other, the
+  one you are on drawn as a filled pill with its word inside it and the rest as bare
+  icons. Under it, a vertical rail of icons with their words beneath them for the
+  section screens, and the content in the middle.
+
+  The front screen takes the desktop launcher's shape: the versions this device holds in
+  a column on the left, the one chosen on the right as a page - a micro label, its name
+  large, one line of facts, the action, then what the profile is. The page reads top to
+  bottom instead of in cards, which is what lets the one real action stand out.
+-->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/shadow_black">
+
+    <dev.saturn.client.ShadowBackdrop
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fitsSystemWindows="true"
+        android:orientation="vertical">
+
+        <!-- The bar. -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingStart="@dimen/pad"
+            android:paddingEnd="@dimen/pad">
+
+            <ImageView
+                android:id="@+id/bar_back"
+                android:layout_width="26dp"
+                android:layout_height="26dp"
+                android:contentDescription="@string/back"
+                android:scaleType="fitCenter"
+                android:src="@drawable/ic_back"
+                android:visibility="invisible" />
+
+            <ImageView
+                android:id="@+id/bar_mark"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:layout_marginStart="10dp"
+                android:contentDescription="@null"
+                android:scaleType="fitCenter"
+                android:src="@drawable/logo_saturn"
+                android:visibility="gone" />
+
+            <LinearLayout
+                android:id="@+id/bar_head"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="12dp"
+                android:layout_weight="1"
+                android:gravity="center_vertical"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/bar_title"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:ellipsize="end"
+                    android:maxLines="1"
+                    android:text="@string/app_name"
+                    android:textColor="@color/shadow_silver"
+                    android:textSize="19sp" />
+
+                <TextView
+                    android:id="@+id/bar_caption"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="1dp"
+                    android:ellipsize="end"
+                    android:maxLines="1"
+                    android:textColor="@color/shadow_faint"
+                    android:textSize="11sp"
+                    android:visibility="gone" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/bar_items"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:gravity="center_vertical"
+                android:orientation="horizontal" />
+        </LinearLayout>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="@color/shadow_rule" />
+
+        <!-- Everything under it. -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:baselineAligned="false"
+            android:orientation="horizontal">
+
+            <!-- The rail: only the section screens use it. -->
+            <ScrollView
+                android:id="@+id/rail"
+                android:layout_width="92dp"
+                android:layout_height="match_parent"
+                android:background="@color/shadow_void"
+                android:scrollbars="none"
+                android:visibility="gone">
+
+                <LinearLayout
+                    android:id="@+id/rail_items"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:paddingTop="10dp" />
+            </ScrollView>
+
+            <FrameLayout
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1">
+
+                <!-- Front screen: the versions, and the one chosen as a page. -->
+                <LinearLayout
+                    android:id="@+id/home_pane"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:orientation="horizontal">
+
+                    <LinearLayout
+                        android:layout_width="@dimen/home_side_w"
+                        android:layout_height="match_parent"
+                        android:background="@color/shadow_void"
+                        android:orientation="vertical">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:gravity="center_vertical"
+                            android:orientation="horizontal"
+                            android:paddingStart="18dp"
+                            android:paddingTop="12dp"
+                            android:paddingEnd="10dp"
+                            android:paddingBottom="6dp">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:letterSpacing="0.12"
+                                android:text="VERSIONS"
+                                android:textColor="@color/shadow_faint"
+                                android:textSize="11sp" />
+
+                            <TextView
+                                android:id="@+id/home_side_count"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginStart="7dp"
+                                android:layout_weight="1"
+                                android:textColor="@color/shadow_faint"
+                                android:textSize="11sp" />
+
+                            <TextView
+                                android:id="@+id/home_get"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:background="@drawable/flat_chip"
+                                android:paddingStart="10dp"
+                                android:paddingTop="4dp"
+                                android:paddingEnd="10dp"
+                                android:paddingBottom="4dp"
+                                android:text="get"
+                                android:textColor="@color/shadow_accent"
+                                android:textSize="12sp" />
+                        </LinearLayout>
+
+                        <ScrollView
+                            android:id="@+id/home_side_scroll"
+                            android:layout_width="match_parent"
+                            android:layout_height="0dp"
+                            android:layout_weight="1"
+                            android:clipToPadding="false"
+                            android:scrollbars="none">
+
+                            <LinearLayout
+                                android:id="@+id/home_versions"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:orientation="vertical"
+                                android:paddingStart="8dp"
+                                android:paddingTop="2dp"
+                                android:paddingEnd="8dp"
+                                android:paddingBottom="8dp" />
+                        </ScrollView>
+
+                        <TextView
+                            android:id="@+id/home_footer"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:paddingStart="18dp"
+                            android:paddingTop="6dp"
+                            android:paddingEnd="12dp"
+                            android:paddingBottom="10dp"
+                            android:textColor="@color/shadow_faint"
+                            android:textSize="10sp" />
+                    </LinearLayout>
+
+                    <View
+                        android:layout_width="1dp"
+                        android:layout_height="match_parent"
+                        android:background="@color/shadow_rule" />
+
+                    <!-- The chosen version as a page, the way the desktop shows it. -->
+                    <ScrollView
+                        android:id="@+id/home_scroll"
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1"
+                        android:clipToPadding="false"
+                        android:scrollbars="none">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="vertical"
+                            android:paddingStart="20dp"
+                            android:paddingTop="12dp"
+                            android:paddingEnd="20dp"
+                            android:paddingBottom="16dp">
+
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:gravity="center_vertical"
+                                android:orientation="horizontal">
+
+                                <View
+                                    android:id="@+id/home_dot"
+                                    android:layout_width="6dp"
+                                    android:layout_height="6dp"
+                                    android:background="@drawable/home_dot" />
+
+                                <TextView
+                                    android:id="@+id/home_eyebrow"
+                                    android:layout_width="0dp"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginStart="8dp"
+                                    android:layout_weight="1"
+                                    android:ellipsize="end"
+                                    android:letterSpacing="0.08"
+                                    android:maxLines="1"
+                                    android:textColor="@color/shadow_mist"
+                                    android:textSize="11sp" />
+                            </LinearLayout>
+
+                            <TextView
+                                android:id="@+id/home_title"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="2dp"
+                                android:ellipsize="end"
+                                android:maxLines="1"
+                                android:textColor="@color/shadow_silver"
+                                android:textSize="32sp"
+                                android:textStyle="bold" />
+
+                            <TextView
+                                android:id="@+id/home_stats"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="3dp"
+                                android:ellipsize="end"
+                                android:maxLines="1"
+                                android:textColor="@color/shadow_mist"
+                                android:textSize="13sp" />
+
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="12dp"
+                                android:gravity="center_vertical"
+                                android:orientation="horizontal">
+
+                                <Button
+                                    android:id="@+id/play"
+                                    android:layout_width="170dp"
+                                    android:layout_height="44dp"
+                                    android:background="@drawable/play_primary"
+                                    android:letterSpacing="0.08"
+                                    android:text="@string/play"
+                                    android:textColor="@color/shadow_black"
+                                    android:textSize="14sp"
+                                    android:textStyle="bold" />
+
+                                <LinearLayout
+                                    android:id="@+id/play_version"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="44dp"
+                                    android:layout_marginStart="10dp"
+                                    android:background="@drawable/flat_chip"
+                                    android:gravity="center_vertical"
+                                    android:orientation="horizontal"
+                                    android:paddingStart="12dp"
+                                    android:paddingEnd="10dp">
+
+                                    <ImageView
+                                        android:id="@+id/play_version_mark"
+                                        android:layout_width="22dp"
+                                        android:layout_height="22dp"
+                                        android:contentDescription="@null"
+                                        android:scaleType="fitCenter" />
+
+                                    <TextView
+                                        android:id="@+id/play_version_name"
+                                        android:layout_width="wrap_content"
+                                        android:layout_height="wrap_content"
+                                        android:layout_marginStart="9dp"
+                                        android:ellipsize="end"
+                                        android:maxLines="1"
+                                        android:maxWidth="180dp"
+                                        android:textColor="@color/shadow_silver"
+                                        android:textSize="13sp" />
+
+                                    <TextView
+                                        android:layout_width="wrap_content"
+                                        android:layout_height="wrap_content"
+                                        android:layout_marginStart="8dp"
+                                        android:text="▾"
+                                        android:textColor="@color/shadow_faint"
+                                        android:textSize="12sp" />
+                                </LinearLayout>
+                            </LinearLayout>
+
+                            <LinearLayout
+                                android:id="@+id/home_tabs"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="12dp"
+                                android:gravity="center_vertical"
+                                android:orientation="horizontal" />
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="16dp"
+                                android:letterSpacing="0.12"
+                                android:text="THIS PROFILE"
+                                android:textColor="@color/shadow_faint"
+                                android:textSize="11sp" />
+
+                            <LinearLayout
+                                android:id="@+id/home_profile"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="8dp"
+                                android:background="@drawable/card"
+                                android:orientation="vertical"
+                                android:paddingTop="4dp"
+                                android:paddingBottom="4dp" />
+                        </LinearLayout>
+                    </ScrollView>
+                </LinearLayout>
+
+                <!-- Instances. -->
+                <ListView
+                    android:id="@+id/instances_pane"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:cacheColorHint="@android:color/transparent"
+                    android:clipToPadding="false"
+                    android:divider="@color/shadow_rule"
+                    android:dividerHeight="1dp"
+                    android:paddingStart="@dimen/pad"
+                    android:paddingTop="@dimen/pad_small"
+                    android:paddingEnd="@dimen/pad"
+                    android:paddingBottom="@dimen/pad"
+                    android:scrollbars="none"
+                    android:visibility="gone" />
+
+                <!-- The add-ons of one instance. -->
+                <ListView
+                    android:id="@+id/content_pane"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:cacheColorHint="@android:color/transparent"
+                    android:clipToPadding="false"
+                    android:divider="@color/shadow_rule"
+                    android:dividerHeight="1dp"
+                    android:paddingStart="@dimen/pad"
+                    android:paddingTop="@dimen/pad_small"
+                    android:paddingEnd="@dimen/pad"
+                    android:scrollbars="none"
+                    android:visibility="gone" />
+
+                <!-- Settings: groups of cards. -->
+                <ScrollView
+                    android:id="@+id/settings_pane"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:clipToPadding="false"
+                    android:paddingStart="@dimen/pad"
+                    android:paddingTop="@dimen/pad"
+                    android:paddingEnd="@dimen/pad"
+                    android:paddingBottom="@dimen/pad"
+                    android:scrollbars="none"
+                    android:visibility="gone">
+
+                    <LinearLayout
+                        android:id="@+id/settings_rows"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical" />
+                </ScrollView>
+
+                <!-- The launcher's own log, and the Java game's last transcript. -->
+                <ScrollView
+                    android:id="@+id/log_pane"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:clipToPadding="false"
+                    android:padding="@dimen/pad"
+                    android:scrollbars="none"
+                    android:visibility="gone">
+
+                    <TextView
+                        android:id="@+id/log_text"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="monospace"
+                        android:lineSpacingExtra="3dp"
+                        android:textColor="@color/shadow_mist"
+                        android:textIsSelectable="true"
+                        android:textSize="12sp" />
+                </ScrollView>
+
+                <TextView
+                    android:id="@+id/pane_empty"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:layout_marginStart="24dp"
+                    android:layout_marginEnd="24dp"
+                    android:background="@drawable/card"
+                    android:gravity="center"
+                    android:lineSpacingExtra="4dp"
+                    android:paddingStart="26dp"
+                    android:paddingTop="22dp"
+                    android:paddingEnd="26dp"
+                    android:paddingBottom="22dp"
+                    android:textColor="@color/shadow_mist"
+                    android:textSize="@dimen/text_body"
+                    android:visibility="gone" />
+            </FrameLayout>
+        </LinearLayout>
+    </LinearLayout>
+</FrameLayout>

@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  One entry in the vertical rail that section screens use: a picture with its word
+  under it, and a filled pill behind the picture when it is the one showing.
+
+  The rail is 92dp because the word under the icon is the part that identifies the
+  section, and it needs to fit without being cut.
+-->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="?android:attr/selectableItemBackground"
+    android:gravity="center_horizontal"
+    android:orientation="vertical"
+    android:paddingTop="10dp"
+    android:paddingBottom="12dp">
+
+    <FrameLayout
+        android:layout_width="60dp"
+        android:layout_height="36dp">
+
+        <View
+            android:id="@+id/rail_pill"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@drawable/nav_pill"
+            android:visibility="invisible" />
+
+        <ImageView
+            android:id="@+id/rail_mark"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:layout_gravity="center"
+            android:contentDescription="@null"
+            android:scaleType="fitCenter" />
+    </FrameLayout>
+
+    <TextView
+        android:id="@+id/rail_label"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="5dp"
+        android:ellipsize="end"
+        android:maxLines="2"
+        android:textAlignment="center"
+        android:textColor="@color/shadow_faint"
+        android:textSize="12sp" />
+</LinearLayout>

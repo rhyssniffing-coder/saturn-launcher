@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  One destination in the bottom bar: a picture inside a pill and its word under it.
+
+  Sized for a thumb on a phone held sideways, not for a desktop toolbar. The old bar
+  was 20dp of icon and 11sp of word, which is a thing you have to aim at; this is a
+  thing you put your hand on.
+-->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="0dp"
+    android:layout_height="match_parent"
+    android:layout_weight="1"
+    android:background="?android:attr/selectableItemBackground"
+    android:gravity="center"
+    android:orientation="vertical">
+
+    <FrameLayout
+        android:layout_width="76dp"
+        android:layout_height="34dp">
+
+        <View
+            android:id="@+id/nav_pill"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@drawable/nav_pill"
+            android:visibility="invisible" />
+
+        <ImageView
+            android:id="@+id/nav_icon"
+            android:layout_width="26dp"
+            android:layout_height="26dp"
+            android:layout_gravity="center"
+            android:contentDescription="@null"
+            android:scaleType="fitCenter" />
+    </FrameLayout>
+
+    <TextView
+        android:id="@+id/nav_label"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="5dp"
+        android:maxLines="1"
+        android:textColor="@color/shadow_faint"
+        android:textSize="14sp" />
+</LinearLayout>

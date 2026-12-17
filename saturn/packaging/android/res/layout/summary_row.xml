@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  A dense row: one line of words, one small mark, one badge.
+
+  The list row is 66dp because Pojav sized it for a thumb on a portrait phone. In
+  landscape that height means three rows fill the screen and the rest of the list is
+  off page, so the summaries that are not the point of the screen get a 52dp line
+  instead and four or five of them stay visible.
+-->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="52dp"
+    android:background="?android:attr/selectableItemBackground"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:paddingStart="@dimen/pad_small"
+    android:paddingEnd="@dimen/pad_small">
+
+    <ImageView
+        android:id="@+id/line_mark"
+        android:layout_width="18dp"
+        android:layout_height="18dp"
+        android:contentDescription="@null"
+        android:scaleType="fitCenter" />
+
+    <TextView
+        android:id="@+id/line_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/pad_small"
+        android:ellipsize="end"
+        android:maxLines="1"
+        android:textColor="@color/shadow_silver"
+        android:textSize="@dimen/text_row" />
+
+    <TextView
+        android:id="@+id/line_detail"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/pad_small"
+        android:layout_weight="1"
+        android:ellipsize="end"
+        android:maxLines="1"
+        android:textColor="@color/shadow_faint"
+        android:textSize="@dimen/text_small" />
+
+    <TextView
+        android:id="@+id/line_state"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/pad_small"
+        android:textSize="@dimen/text_small" />
+</LinearLayout>

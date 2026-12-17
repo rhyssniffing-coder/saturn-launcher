@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The row in use: the raised plate from the desktop sidebar, with no extra rim. -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
+    <solid android:color="@color/shadow_slate" />
+    <corners android:radius="8dp" />
+</shape>

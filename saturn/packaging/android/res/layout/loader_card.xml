@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  One loader on the picker's first pane: its mark, its name, what choosing it does,
+  and how much of it is already on this device. A card rather than a row because the
+  thing a player is deciding here is which family of files they want, and that is a
+  picture before it is a word.
+-->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/card"
+    android:orientation="vertical"
+    android:padding="14dp">
+
+    <ImageView
+        android:id="@+id/card_mark"
+        android:layout_width="52dp"
+        android:layout_height="52dp"
+        android:background="@drawable/loader_tile"
+        android:contentDescription="@null"
+        android:padding="9dp"
+        android:scaleType="fitCenter" />
+
+    <TextView
+        android:id="@+id/card_title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:ellipsize="end"
+        android:letterSpacing="0.04"
+        android:maxLines="1"
+        android:textColor="@color/shadow_silver"
+        android:textSize="@dimen/text_body" />
+
+    <TextView
+        android:id="@+id/card_detail"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:layout_weight="1"
+        android:ellipsize="end"
+        android:maxLines="3"
+        android:minLines="2"
+        android:textColor="@color/shadow_mist"
+        android:textSize="@dimen/text_small" />
+
+    <TextView
+        android:id="@+id/card_state"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:ellipsize="end"
+        android:letterSpacing="0.08"
+        android:maxLines="1"
+        android:textColor="@color/shadow_faint"
+        android:textSize="@dimen/text_small" />
+</LinearLayout>

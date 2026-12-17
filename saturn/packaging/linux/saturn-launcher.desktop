@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Saturn
+GenericName=Game launcher
+Comment=Install, prepare and play Saturn, Minecraft: Java Edition 26.3 rewritten in Rust
+Exec=saturn-launcher
+Icon=saturn
+Terminal=false
+Categories=Game;
+StartupWMClass=saturn-launcher

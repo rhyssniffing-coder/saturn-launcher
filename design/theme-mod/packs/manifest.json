@@ -1,0 +1,1374 @@
+[
+ {
+  "pack": "saturn_theme",
+  "packName": "Saturn theme: widgets",
+  "sprite": "gui/sprites/widget/button",
+  "size": "200x20",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme\\assets\\saturn_theme\\textures\\gui\\sprites\\widget\\button.png"
+ },
+ {
+  "pack": "saturn_theme",
+  "packName": "Saturn theme: widgets",
+  "sprite": "gui/sprites/widget/button_highlighted",
+  "size": "200x20",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme\\assets\\saturn_theme\\textures\\gui\\sprites\\widget\\button_highlighted.png"
+ },
+ {
+  "pack": "saturn_theme",
+  "packName": "Saturn theme: widgets",
+  "sprite": "gui/sprites/widget/button_disabled",
+  "size": "200x20",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme\\assets\\saturn_theme\\textures\\gui\\sprites\\widget\\button_disabled.png"
+ },
+ {
+  "pack": "saturn_theme",
+  "packName": "Saturn theme: widgets",
+  "sprite": "gui/sprites/widget/slider",
+  "size": "200x20",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme\\assets\\saturn_theme\\textures\\gui\\sprites\\widget\\slider.png"
+ },
+ {
+  "pack": "saturn_theme",
+  "packName": "Saturn theme: widgets",
+  "sprite": "gui/sprites/widget/slider_highlighted",
+  "size": "200x20",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme\\assets\\saturn_theme\\textures\\gui\\sprites\\widget\\slider_highlighted.png"
+ },
+ {
+  "pack": "saturn_theme",
+  "packName": "Saturn theme: widgets",
+  "sprite": "gui/sprites/widget/slider_handle",
+  "size": "8x20",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme\\assets\\saturn_theme\\textures\\gui\\sprites\\widget\\slider_handle.png"
+ },
+ {
+  "pack": "saturn_theme",
+  "packName": "Saturn theme: widgets",
+  "sprite": "gui/sprites/widget/slider_handle_highlighted",
+  "size": "8x20",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme\\assets\\saturn_theme\\textures\\gui\\sprites\\widget\\slider_handle_highlighted.png"
+ },
+ {
+  "pack": "saturn_theme",
+  "packName": "Saturn theme: widgets",
+  "sprite": "gui/sprites/widget/text_field",
+  "size": "200x20",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme\\assets\\saturn_theme\\textures\\gui\\sprites\\widget\\text_field.png"
+ },
+ {
+  "pack": "saturn_theme",
+  "packName": "Saturn theme: widgets",
+  "sprite": "gui/sprites/widget/text_field_highlighted",
+  "size": "200x20",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme\\assets\\saturn_theme\\textures\\gui\\sprites\\widget\\text_field_highlighted.png"
+ },
+ {
+  "pack": "saturn_theme",
+  "packName": "Saturn theme: widgets",
+  "sprite": "gui/sprites/widget/checkbox",
+  "size": "20x20",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme\\assets\\saturn_theme\\textures\\gui\\sprites\\widget\\checkbox.png"
+ },
+ {
+  "pack": "saturn_theme",
+  "packName": "Saturn theme: widgets",
+  "sprite": "gui/sprites/widget/checkbox_highlighted",
+  "size": "20x20",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme\\assets\\saturn_theme\\textures\\gui\\sprites\\widget\\checkbox_highlighted.png"
+ },
+ {
+  "pack": "saturn_theme",
+  "packName": "Saturn theme: widgets",
+  "sprite": "gui/sprites/widget/checkbox_selected",
+  "size": "20x20",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme\\assets\\saturn_theme\\textures\\gui\\sprites\\widget\\checkbox_selected.png"
+ },
+ {
+  "pack": "saturn_theme",
+  "packName": "Saturn theme: widgets",
+  "sprite": "gui/sprites/widget/checkbox_selected_highlighted",
+  "size": "20x20",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme\\assets\\saturn_theme\\textures\\gui\\sprites\\widget\\checkbox_selected_highlighted.png"
+ },
+ {
+  "pack": "saturn_theme",
+  "packName": "Saturn theme: widgets",
+  "sprite": "gui/sprites/widget/tab",
+  "size": "130x24",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme\\assets\\saturn_theme\\textures\\gui\\sprites\\widget\\tab.png"
+ },
+ {
+  "pack": "saturn_theme",
+  "packName": "Saturn theme: widgets",
+  "sprite": "gui/sprites/widget/tab_highlighted",
+  "size": "130x24",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme\\assets\\saturn_theme\\textures\\gui\\sprites\\widget\\tab_highlighted.png"
+ },
+ {
+  "pack": "saturn_theme",
+  "packName": "Saturn theme: widgets",
+  "sprite": "gui/sprites/widget/tab_selected",
+  "size": "130x24",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme\\assets\\saturn_theme\\textures\\gui\\sprites\\widget\\tab_selected.png"
+ },
+ {
+  "pack": "saturn_theme",
+  "packName": "Saturn theme: widgets",
+  "sprite": "gui/sprites/widget/tab_selected_highlighted",
+  "size": "130x24",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme\\assets\\saturn_theme\\textures\\gui\\sprites\\widget\\tab_selected_highlighted.png"
+ },
+ {
+  "pack": "saturn_theme",
+  "packName": "Saturn theme: widgets",
+  "sprite": "gui/sprites/widget/scroller",
+  "size": "6x32",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme\\assets\\saturn_theme\\textures\\gui\\sprites\\widget\\scroller.png"
+ },
+ {
+  "pack": "saturn_theme",
+  "packName": "Saturn theme: widgets",
+  "sprite": "gui/sprites/widget/scroller_background",
+  "size": "6x32",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme\\assets\\saturn_theme\\textures\\gui\\sprites\\widget\\scroller_background.png"
+ },
+ {
+  "pack": "saturn_theme",
+  "packName": "Saturn theme: widgets",
+  "sprite": "gui/sprites/widget/cross_button",
+  "size": "14x14",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme\\assets\\saturn_theme\\textures\\gui\\sprites\\widget\\cross_button.png"
+ },
+ {
+  "pack": "saturn_theme",
+  "packName": "Saturn theme: widgets",
+  "sprite": "gui/sprites/widget/cross_button_highlighted",
+  "size": "14x14",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme\\assets\\saturn_theme\\textures\\gui\\sprites\\widget\\cross_button_highlighted.png"
+ },
+ {
+  "pack": "saturn_theme",
+  "packName": "Saturn theme: widgets",
+  "sprite": "gui/sprites/widget/page_backward",
+  "size": "23x13",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme\\assets\\saturn_theme\\textures\\gui\\sprites\\widget\\page_backward.png"
+ },
+ {
+  "pack": "saturn_theme",
+  "packName": "Saturn theme: widgets",
+  "sprite": "gui/sprites/widget/page_backward_highlighted",
+  "size": "23x13",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme\\assets\\saturn_theme\\textures\\gui\\sprites\\widget\\page_backward_highlighted.png"
+ },
+ {
+  "pack": "saturn_theme",
+  "packName": "Saturn theme: widgets",
+  "sprite": "gui/sprites/widget/page_forward",
+  "size": "23x13",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme\\assets\\saturn_theme\\textures\\gui\\sprites\\widget\\page_forward.png"
+ },
+ {
+  "pack": "saturn_theme",
+  "packName": "Saturn theme: widgets",
+  "sprite": "gui/sprites/widget/page_forward_highlighted",
+  "size": "23x13",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme\\assets\\saturn_theme\\textures\\gui\\sprites\\widget\\page_forward_highlighted.png"
+ },
+ {
+  "pack": "saturn_theme",
+  "packName": "Saturn theme: widgets",
+  "sprite": "gui/menu_background",
+  "size": "16x16",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme\\assets\\saturn_theme\\textures\\gui\\menu_background.png"
+ },
+ {
+  "pack": "saturn_theme",
+  "packName": "Saturn theme: widgets",
+  "sprite": "gui/inworld_menu_background",
+  "size": "16x16",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme\\assets\\saturn_theme\\textures\\gui\\inworld_menu_background.png"
+ },
+ {
+  "pack": "saturn_theme",
+  "packName": "Saturn theme: widgets",
+  "sprite": "gui/menu_list_background",
+  "size": "16x16",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme\\assets\\saturn_theme\\textures\\gui\\menu_list_background.png"
+ },
+ {
+  "pack": "saturn_theme",
+  "packName": "Saturn theme: widgets",
+  "sprite": "gui/inworld_menu_list_background",
+  "size": "16x16",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme\\assets\\saturn_theme\\textures\\gui\\inworld_menu_list_background.png"
+ },
+ {
+  "pack": "saturn_theme",
+  "packName": "Saturn theme: widgets",
+  "sprite": "gui/tab_header_background",
+  "size": "16x16",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme\\assets\\saturn_theme\\textures\\gui\\tab_header_background.png"
+ },
+ {
+  "pack": "saturn_theme",
+  "packName": "Saturn theme: widgets",
+  "sprite": "gui/header_separator",
+  "size": "32x2",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme\\assets\\saturn_theme\\textures\\gui\\header_separator.png"
+ },
+ {
+  "pack": "saturn_theme",
+  "packName": "Saturn theme: widgets",
+  "sprite": "gui/footer_separator",
+  "size": "32x2",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme\\assets\\saturn_theme\\textures\\gui\\footer_separator.png"
+ },
+ {
+  "pack": "saturn_theme",
+  "packName": "Saturn theme: widgets",
+  "sprite": "gui/inworld_header_separator",
+  "size": "32x2",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme\\assets\\saturn_theme\\textures\\gui\\inworld_header_separator.png"
+ },
+ {
+  "pack": "saturn_theme",
+  "packName": "Saturn theme: widgets",
+  "sprite": "gui/inworld_footer_separator",
+  "size": "32x2",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme\\assets\\saturn_theme\\textures\\gui\\inworld_footer_separator.png"
+ },
+ {
+  "pack": "saturn_theme",
+  "packName": "Saturn theme: widgets",
+  "sprite": "gui/sprites/popup/background",
+  "size": "236x34",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme\\assets\\saturn_theme\\textures\\gui\\sprites\\popup\\background.png"
+ },
+ {
+  "pack": "saturn_theme",
+  "packName": "Saturn theme: widgets",
+  "sprite": "gui/sprites/tooltip/background",
+  "size": "100x100",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme\\assets\\saturn_theme\\textures\\gui\\sprites\\tooltip\\background.png"
+ },
+ {
+  "pack": "saturn_theme",
+  "packName": "Saturn theme: widgets",
+  "sprite": "gui/sprites/tooltip/frame",
+  "size": "100x100",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme\\assets\\saturn_theme\\textures\\gui\\sprites\\tooltip\\frame.png"
+ },
+ {
+  "pack": "saturn_theme",
+  "packName": "Saturn theme: widgets",
+  "sprite": "gui/sprites/dialog/warning_button",
+  "size": "20x20",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme\\assets\\saturn_theme\\textures\\gui\\sprites\\dialog\\warning_button.png"
+ },
+ {
+  "pack": "saturn_theme",
+  "packName": "Saturn theme: widgets",
+  "sprite": "gui/sprites/dialog/warning_button_highlighted",
+  "size": "20x20",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme\\assets\\saturn_theme\\textures\\gui\\sprites\\dialog\\warning_button_highlighted.png"
+ },
+ {
+  "pack": "saturn_theme",
+  "packName": "Saturn theme: widgets",
+  "sprite": "gui/sprites/dialog/warning_button_disabled",
+  "size": "20x20",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme\\assets\\saturn_theme\\textures\\gui\\sprites\\dialog\\warning_button_disabled.png"
+ },
+ {
+  "pack": "saturn_theme_title",
+  "packName": "Saturn theme: title",
+  "sprite": "gui/title/minecraft",
+  "size": "1024x256",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_title\\assets\\saturn_theme_title\\textures\\gui\\title\\minecraft.png"
+ },
+ {
+  "pack": "saturn_theme_title",
+  "packName": "Saturn theme: title",
+  "sprite": "gui/title/edition",
+  "size": "512x64",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_title\\assets\\saturn_theme_title\\textures\\gui\\title\\edition.png"
+ },
+ {
+  "pack": "saturn_theme_title",
+  "packName": "Saturn theme: title",
+  "sprite": "gui/title/background/panorama_overlay",
+  "size": "1x1",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_title\\assets\\saturn_theme_title\\textures\\gui\\title\\background\\panorama_overlay.png"
+ },
+ {
+  "pack": "saturn_theme_title",
+  "packName": "Saturn theme: title",
+  "sprite": "gui/title/background/panorama_0",
+  "size": "1024x1024",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_title\\assets\\saturn_theme_title\\textures\\gui\\title\\background\\panorama_0.png"
+ },
+ {
+  "pack": "saturn_theme_title",
+  "packName": "Saturn theme: title",
+  "sprite": "gui/title/background/panorama_1",
+  "size": "1024x1024",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_title\\assets\\saturn_theme_title\\textures\\gui\\title\\background\\panorama_1.png"
+ },
+ {
+  "pack": "saturn_theme_title",
+  "packName": "Saturn theme: title",
+  "sprite": "gui/title/background/panorama_2",
+  "size": "1024x1024",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_title\\assets\\saturn_theme_title\\textures\\gui\\title\\background\\panorama_2.png"
+ },
+ {
+  "pack": "saturn_theme_title",
+  "packName": "Saturn theme: title",
+  "sprite": "gui/title/background/panorama_3",
+  "size": "1024x1024",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_title\\assets\\saturn_theme_title\\textures\\gui\\title\\background\\panorama_3.png"
+ },
+ {
+  "pack": "saturn_theme_title",
+  "packName": "Saturn theme: title",
+  "sprite": "gui/title/background/panorama_4",
+  "size": "1024x1024",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_title\\assets\\saturn_theme_title\\textures\\gui\\title\\background\\panorama_4.png"
+ },
+ {
+  "pack": "saturn_theme_title",
+  "packName": "Saturn theme: title",
+  "sprite": "gui/title/background/panorama_5",
+  "size": "1024x1024",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_title\\assets\\saturn_theme_title\\textures\\gui\\title\\background\\panorama_5.png"
+ },
+ {
+  "pack": "saturn_theme_hud",
+  "packName": "Saturn theme: HUD",
+  "sprite": "gui/sprites/hud/hotbar",
+  "size": "182x22",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_hud\\assets\\saturn_theme_hud\\textures\\gui\\sprites\\hud\\hotbar.png"
+ },
+ {
+  "pack": "saturn_theme_hud",
+  "packName": "Saturn theme: HUD",
+  "sprite": "gui/sprites/hud/hotbar_selection",
+  "size": "24x23",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_hud\\assets\\saturn_theme_hud\\textures\\gui\\sprites\\hud\\hotbar_selection.png"
+ },
+ {
+  "pack": "saturn_theme_hud",
+  "packName": "Saturn theme: HUD",
+  "sprite": "gui/sprites/hud/hotbar_offhand_left",
+  "size": "29x24",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_hud\\assets\\saturn_theme_hud\\textures\\gui\\sprites\\hud\\hotbar_offhand_left.png"
+ },
+ {
+  "pack": "saturn_theme_hud",
+  "packName": "Saturn theme: HUD",
+  "sprite": "gui/sprites/hud/hotbar_offhand_right",
+  "size": "29x24",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_hud\\assets\\saturn_theme_hud\\textures\\gui\\sprites\\hud\\hotbar_offhand_right.png"
+ },
+ {
+  "pack": "saturn_theme_hud",
+  "packName": "Saturn theme: HUD",
+  "sprite": "gui/sprites/hud/hotbar_attack_indicator_background",
+  "size": "18x18",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_hud\\assets\\saturn_theme_hud\\textures\\gui\\sprites\\hud\\hotbar_attack_indicator_background.png"
+ },
+ {
+  "pack": "saturn_theme_hud",
+  "packName": "Saturn theme: HUD",
+  "sprite": "gui/sprites/hud/hotbar_attack_indicator_progress",
+  "size": "18x18",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_hud\\assets\\saturn_theme_hud\\textures\\gui\\sprites\\hud\\hotbar_attack_indicator_progress.png"
+ },
+ {
+  "pack": "saturn_theme_hud",
+  "packName": "Saturn theme: HUD",
+  "sprite": "gui/sprites/hud/experience_bar_background",
+  "size": "182x5",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_hud\\assets\\saturn_theme_hud\\textures\\gui\\sprites\\hud\\experience_bar_background.png"
+ },
+ {
+  "pack": "saturn_theme_hud",
+  "packName": "Saturn theme: HUD",
+  "sprite": "gui/sprites/hud/experience_bar_progress",
+  "size": "182x5",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_hud\\assets\\saturn_theme_hud\\textures\\gui\\sprites\\hud\\experience_bar_progress.png"
+ },
+ {
+  "pack": "saturn_theme_hud",
+  "packName": "Saturn theme: HUD",
+  "sprite": "gui/sprites/hud/jump_bar_background",
+  "size": "182x5",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_hud\\assets\\saturn_theme_hud\\textures\\gui\\sprites\\hud\\jump_bar_background.png"
+ },
+ {
+  "pack": "saturn_theme_hud",
+  "packName": "Saturn theme: HUD",
+  "sprite": "gui/sprites/hud/jump_bar_progress",
+  "size": "182x5",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_hud\\assets\\saturn_theme_hud\\textures\\gui\\sprites\\hud\\jump_bar_progress.png"
+ },
+ {
+  "pack": "saturn_theme_hud",
+  "packName": "Saturn theme: HUD",
+  "sprite": "gui/sprites/hud/jump_bar_cooldown",
+  "size": "182x5",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_hud\\assets\\saturn_theme_hud\\textures\\gui\\sprites\\hud\\jump_bar_cooldown.png"
+ },
+ {
+  "pack": "saturn_theme_hud",
+  "packName": "Saturn theme: HUD",
+  "sprite": "gui/sprites/hud/effect_background",
+  "size": "24x24",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_hud\\assets\\saturn_theme_hud\\textures\\gui\\sprites\\hud\\effect_background.png"
+ },
+ {
+  "pack": "saturn_theme_hud",
+  "packName": "Saturn theme: HUD",
+  "sprite": "gui/sprites/hud/effect_background_ambient",
+  "size": "24x24",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_hud\\assets\\saturn_theme_hud\\textures\\gui\\sprites\\hud\\effect_background_ambient.png"
+ },
+ {
+  "pack": "saturn_theme_hud",
+  "packName": "Saturn theme: HUD",
+  "sprite": "gui/sprites/hud/armor_full",
+  "size": "9x9",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_hud\\assets\\saturn_theme_hud\\textures\\gui\\sprites\\hud\\armor_full.png"
+ },
+ {
+  "pack": "saturn_theme_hud",
+  "packName": "Saturn theme: HUD",
+  "sprite": "gui/sprites/hud/armor_half",
+  "size": "9x9",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_hud\\assets\\saturn_theme_hud\\textures\\gui\\sprites\\hud\\armor_half.png"
+ },
+ {
+  "pack": "saturn_theme_hud",
+  "packName": "Saturn theme: HUD",
+  "sprite": "gui/sprites/hud/armor_empty",
+  "size": "9x9",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_hud\\assets\\saturn_theme_hud\\textures\\gui\\sprites\\hud\\armor_empty.png"
+ },
+ {
+  "pack": "saturn_theme_hud",
+  "packName": "Saturn theme: HUD",
+  "sprite": "gui/sprites/hud/air_empty",
+  "size": "9x9",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_hud\\assets\\saturn_theme_hud\\textures\\gui\\sprites\\hud\\air_empty.png"
+ },
+ {
+  "pack": "saturn_theme_hud",
+  "packName": "Saturn theme: HUD",
+  "sprite": "gui/sprites/hud/food_empty",
+  "size": "9x9",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_hud\\assets\\saturn_theme_hud\\textures\\gui\\sprites\\hud\\food_empty.png"
+ },
+ {
+  "pack": "saturn_theme_hud",
+  "packName": "Saturn theme: HUD",
+  "sprite": "gui/sprites/hud/food_empty_hunger",
+  "size": "9x9",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_hud\\assets\\saturn_theme_hud\\textures\\gui\\sprites\\hud\\food_empty_hunger.png"
+ },
+ {
+  "pack": "saturn_theme_hud",
+  "packName": "Saturn theme: HUD",
+  "sprite": "gui/sprites/hud/crosshair",
+  "size": "15x15",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_hud\\assets\\saturn_theme_hud\\textures\\gui\\sprites\\hud\\crosshair.png"
+ },
+ {
+  "pack": "saturn_theme_hud",
+  "packName": "Saturn theme: HUD",
+  "sprite": "gui/sprites/boss_bar/white_background",
+  "size": "182x5",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_hud\\assets\\saturn_theme_hud\\textures\\gui\\sprites\\boss_bar\\white_background.png"
+ },
+ {
+  "pack": "saturn_theme_hud",
+  "packName": "Saturn theme: HUD",
+  "sprite": "gui/sprites/boss_bar/white_progress",
+  "size": "182x5",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_hud\\assets\\saturn_theme_hud\\textures\\gui\\sprites\\boss_bar\\white_progress.png"
+ },
+ {
+  "pack": "saturn_theme_chat",
+  "packName": "Saturn theme: chat",
+  "sprite": "gui/sprites/toast/system",
+  "size": "160x64",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_chat\\assets\\saturn_theme_chat\\textures\\gui\\sprites\\toast\\system.png"
+ },
+ {
+  "pack": "saturn_theme_chat",
+  "packName": "Saturn theme: chat",
+  "sprite": "gui/sprites/toast/advancement",
+  "size": "160x32",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_chat\\assets\\saturn_theme_chat\\textures\\gui\\sprites\\toast\\advancement.png"
+ },
+ {
+  "pack": "saturn_theme_chat",
+  "packName": "Saturn theme: chat",
+  "sprite": "gui/sprites/toast/recipe",
+  "size": "160x32",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_chat\\assets\\saturn_theme_chat\\textures\\gui\\sprites\\toast\\recipe.png"
+ },
+ {
+  "pack": "saturn_theme_chat",
+  "packName": "Saturn theme: chat",
+  "sprite": "gui/sprites/toast/tutorial",
+  "size": "160x32",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_chat\\assets\\saturn_theme_chat\\textures\\gui\\sprites\\toast\\tutorial.png"
+ },
+ {
+  "pack": "saturn_theme_chat",
+  "packName": "Saturn theme: chat",
+  "sprite": "gui/sprites/toast/now_playing",
+  "size": "160x32",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_chat\\assets\\saturn_theme_chat\\textures\\gui\\sprites\\toast\\now_playing.png"
+ },
+ {
+  "pack": "saturn_theme_chat",
+  "packName": "Saturn theme: chat",
+  "sprite": "gui/sprites/toast/mouse",
+  "size": "20x20",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_chat\\assets\\saturn_theme_chat\\textures\\gui\\sprites\\toast\\mouse.png"
+ },
+ {
+  "pack": "saturn_theme_chat",
+  "packName": "Saturn theme: chat",
+  "sprite": "gui/sprites/toast/right_click",
+  "size": "20x20",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_chat\\assets\\saturn_theme_chat\\textures\\gui\\sprites\\toast\\right_click.png"
+ },
+ {
+  "pack": "saturn_theme_chat",
+  "packName": "Saturn theme: chat",
+  "sprite": "gui/sprites/toast/movement_keys",
+  "size": "20x20",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_chat\\assets\\saturn_theme_chat\\textures\\gui\\sprites\\toast\\movement_keys.png"
+ },
+ {
+  "pack": "saturn_theme_chat",
+  "packName": "Saturn theme: chat",
+  "sprite": "gui/sprites/toast/tree",
+  "size": "20x20",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_chat\\assets\\saturn_theme_chat\\textures\\gui\\sprites\\toast\\tree.png"
+ },
+ {
+  "pack": "saturn_theme_chat",
+  "packName": "Saturn theme: chat",
+  "sprite": "gui/sprites/toast/recipe_book",
+  "size": "20x20",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_chat\\assets\\saturn_theme_chat\\textures\\gui\\sprites\\toast\\recipe_book.png"
+ },
+ {
+  "pack": "saturn_theme_chat",
+  "packName": "Saturn theme: chat",
+  "sprite": "gui/sprites/toast/wooden_planks",
+  "size": "20x20",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_chat\\assets\\saturn_theme_chat\\textures\\gui\\sprites\\toast\\wooden_planks.png"
+ },
+ {
+  "pack": "saturn_theme_chat",
+  "packName": "Saturn theme: chat",
+  "sprite": "gui/sprites/toast/social_interactions",
+  "size": "20x20",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_chat\\assets\\saturn_theme_chat\\textures\\gui\\sprites\\toast\\social_interactions.png"
+ },
+ {
+  "pack": "saturn_theme_chat",
+  "packName": "Saturn theme: chat",
+  "sprite": "gui/sprites/social_interactions/background",
+  "size": "236x34",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_chat\\assets\\saturn_theme_chat\\textures\\gui\\sprites\\social_interactions\\background.png"
+ },
+ {
+  "pack": "saturn_theme_chat",
+  "packName": "Saturn theme: chat",
+  "sprite": "gui/sprites/social_interactions/mute_button",
+  "size": "20x20",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_chat\\assets\\saturn_theme_chat\\textures\\gui\\sprites\\social_interactions\\mute_button.png"
+ },
+ {
+  "pack": "saturn_theme_chat",
+  "packName": "Saturn theme: chat",
+  "sprite": "gui/sprites/social_interactions/mute_button_highlighted",
+  "size": "20x20",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_chat\\assets\\saturn_theme_chat\\textures\\gui\\sprites\\social_interactions\\mute_button_highlighted.png"
+ },
+ {
+  "pack": "saturn_theme_chat",
+  "packName": "Saturn theme: chat",
+  "sprite": "gui/sprites/social_interactions/unmute_button",
+  "size": "20x20",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_chat\\assets\\saturn_theme_chat\\textures\\gui\\sprites\\social_interactions\\unmute_button.png"
+ },
+ {
+  "pack": "saturn_theme_chat",
+  "packName": "Saturn theme: chat",
+  "sprite": "gui/sprites/social_interactions/unmute_button_highlighted",
+  "size": "20x20",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_chat\\assets\\saturn_theme_chat\\textures\\gui\\sprites\\social_interactions\\unmute_button_highlighted.png"
+ },
+ {
+  "pack": "saturn_theme_chat",
+  "packName": "Saturn theme: chat",
+  "sprite": "gui/sprites/social_interactions/report_button",
+  "size": "20x20",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_chat\\assets\\saturn_theme_chat\\textures\\gui\\sprites\\social_interactions\\report_button.png"
+ },
+ {
+  "pack": "saturn_theme_chat",
+  "packName": "Saturn theme: chat",
+  "sprite": "gui/sprites/social_interactions/report_button_highlighted",
+  "size": "20x20",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_chat\\assets\\saturn_theme_chat\\textures\\gui\\sprites\\social_interactions\\report_button_highlighted.png"
+ },
+ {
+  "pack": "saturn_theme_chat",
+  "packName": "Saturn theme: chat",
+  "sprite": "gui/sprites/social_interactions/report_button_disabled",
+  "size": "20x20",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_chat\\assets\\saturn_theme_chat\\textures\\gui\\sprites\\social_interactions\\report_button_disabled.png"
+ },
+ {
+  "pack": "saturn_theme_chat",
+  "packName": "Saturn theme: chat",
+  "sprite": "gui/sprites/icon/chat_modified",
+  "size": "9x9",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_chat\\assets\\saturn_theme_chat\\textures\\gui\\sprites\\icon\\chat_modified.png"
+ },
+ {
+  "pack": "saturn_theme_chat",
+  "packName": "Saturn theme: chat",
+  "sprite": "gui/sprites/icon/search",
+  "size": "12x12",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_chat\\assets\\saturn_theme_chat\\textures\\gui\\sprites\\icon\\search.png"
+ },
+ {
+  "pack": "saturn_theme_chat",
+  "packName": "Saturn theme: chat",
+  "sprite": "gui/sprites/icon/unseen_notification",
+  "size": "10x10",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_chat\\assets\\saturn_theme_chat\\textures\\gui\\sprites\\icon\\unseen_notification.png"
+ },
+ {
+  "pack": "saturn_theme_chat",
+  "packName": "Saturn theme: chat",
+  "sprite": "gui/sprites/notification/1",
+  "size": "8x8",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_chat\\assets\\saturn_theme_chat\\textures\\gui\\sprites\\notification\\1.png"
+ },
+ {
+  "pack": "saturn_theme_chat",
+  "packName": "Saturn theme: chat",
+  "sprite": "gui/sprites/notification/2",
+  "size": "8x8",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_chat\\assets\\saturn_theme_chat\\textures\\gui\\sprites\\notification\\2.png"
+ },
+ {
+  "pack": "saturn_theme_chat",
+  "packName": "Saturn theme: chat",
+  "sprite": "gui/sprites/notification/3",
+  "size": "8x8",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_chat\\assets\\saturn_theme_chat\\textures\\gui\\sprites\\notification\\3.png"
+ },
+ {
+  "pack": "saturn_theme_chat",
+  "packName": "Saturn theme: chat",
+  "sprite": "gui/sprites/notification/4",
+  "size": "8x8",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_chat\\assets\\saturn_theme_chat\\textures\\gui\\sprites\\notification\\4.png"
+ },
+ {
+  "pack": "saturn_theme_chat",
+  "packName": "Saturn theme: chat",
+  "sprite": "gui/sprites/notification/5",
+  "size": "8x8",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_chat\\assets\\saturn_theme_chat\\textures\\gui\\sprites\\notification\\5.png"
+ },
+ {
+  "pack": "saturn_theme_chat",
+  "packName": "Saturn theme: chat",
+  "sprite": "gui/sprites/notification/more",
+  "size": "8x8",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_chat\\assets\\saturn_theme_chat\\textures\\gui\\sprites\\notification\\more.png"
+ },
+ {
+  "pack": "saturn_theme_inventory",
+  "packName": "Saturn theme: inventory",
+  "sprite": "gui/sprites/container/slot",
+  "size": "18x18",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_inventory\\assets\\saturn_theme_inventory\\textures\\gui\\sprites\\container\\slot.png"
+ },
+ {
+  "pack": "saturn_theme_inventory",
+  "packName": "Saturn theme: inventory",
+  "sprite": "gui/sprites/container/slot_highlight_back",
+  "size": "24x24",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_inventory\\assets\\saturn_theme_inventory\\textures\\gui\\sprites\\container\\slot_highlight_back.png"
+ },
+ {
+  "pack": "saturn_theme_inventory",
+  "packName": "Saturn theme: inventory",
+  "sprite": "gui/sprites/container/slot_highlight_front",
+  "size": "24x24",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_inventory\\assets\\saturn_theme_inventory\\textures\\gui\\sprites\\container\\slot_highlight_front.png"
+ },
+ {
+  "pack": "saturn_theme_inventory",
+  "packName": "Saturn theme: inventory",
+  "sprite": "gui/sprites/container/inventory/effect_background",
+  "size": "32x32",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_inventory\\assets\\saturn_theme_inventory\\textures\\gui\\sprites\\container\\inventory\\effect_background.png"
+ },
+ {
+  "pack": "saturn_theme_inventory",
+  "packName": "Saturn theme: inventory",
+  "sprite": "gui/sprites/container/inventory/effect_background_ambient",
+  "size": "32x32",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_inventory\\assets\\saturn_theme_inventory\\textures\\gui\\sprites\\container\\inventory\\effect_background_ambient.png"
+ },
+ {
+  "pack": "saturn_theme_inventory",
+  "packName": "Saturn theme: inventory",
+  "sprite": "gui/sprites/gamemode_switcher/slot",
+  "size": "26x26",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_inventory\\assets\\saturn_theme_inventory\\textures\\gui\\sprites\\gamemode_switcher\\slot.png"
+ },
+ {
+  "pack": "saturn_theme_inventory",
+  "packName": "Saturn theme: inventory",
+  "sprite": "gui/sprites/gamemode_switcher/selection",
+  "size": "26x26",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_inventory\\assets\\saturn_theme_inventory\\textures\\gui\\sprites\\gamemode_switcher\\selection.png"
+ },
+ {
+  "pack": "saturn_theme_inventory",
+  "packName": "Saturn theme: inventory",
+  "sprite": "gui/sprites/recipe_book/tab",
+  "size": "35x27",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_inventory\\assets\\saturn_theme_inventory\\textures\\gui\\sprites\\recipe_book\\tab.png"
+ },
+ {
+  "pack": "saturn_theme_inventory",
+  "packName": "Saturn theme: inventory",
+  "sprite": "gui/sprites/recipe_book/tab_selected",
+  "size": "35x27",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_inventory\\assets\\saturn_theme_inventory\\textures\\gui\\sprites\\recipe_book\\tab_selected.png"
+ },
+ {
+  "pack": "saturn_theme_inventory",
+  "packName": "Saturn theme: inventory",
+  "sprite": "gui/sprites/recipe_book/button",
+  "size": "20x18",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_inventory\\assets\\saturn_theme_inventory\\textures\\gui\\sprites\\recipe_book\\button.png"
+ },
+ {
+  "pack": "saturn_theme_inventory",
+  "packName": "Saturn theme: inventory",
+  "sprite": "gui/sprites/recipe_book/button_highlighted",
+  "size": "20x18",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_inventory\\assets\\saturn_theme_inventory\\textures\\gui\\sprites\\recipe_book\\button_highlighted.png"
+ },
+ {
+  "pack": "saturn_theme_inventory",
+  "packName": "Saturn theme: inventory",
+  "sprite": "gui/sprites/recipe_book/crafting_overlay",
+  "size": "24x24",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_inventory\\assets\\saturn_theme_inventory\\textures\\gui\\sprites\\recipe_book\\crafting_overlay.png"
+ },
+ {
+  "pack": "saturn_theme_inventory",
+  "packName": "Saturn theme: inventory",
+  "sprite": "gui/sprites/recipe_book/crafting_overlay_highlighted",
+  "size": "24x24",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_inventory\\assets\\saturn_theme_inventory\\textures\\gui\\sprites\\recipe_book\\crafting_overlay_highlighted.png"
+ },
+ {
+  "pack": "saturn_theme_inventory",
+  "packName": "Saturn theme: inventory",
+  "sprite": "gui/sprites/recipe_book/overlay_recipe",
+  "size": "32x32",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_inventory\\assets\\saturn_theme_inventory\\textures\\gui\\sprites\\recipe_book\\overlay_recipe.png"
+ },
+ {
+  "pack": "saturn_theme_inventory",
+  "packName": "Saturn theme: inventory",
+  "sprite": "gui/sprites/recipe_book/page_backward",
+  "size": "12x17",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_inventory\\assets\\saturn_theme_inventory\\textures\\gui\\sprites\\recipe_book\\page_backward.png"
+ },
+ {
+  "pack": "saturn_theme_inventory",
+  "packName": "Saturn theme: inventory",
+  "sprite": "gui/sprites/recipe_book/page_backward_highlighted",
+  "size": "12x17",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_inventory\\assets\\saturn_theme_inventory\\textures\\gui\\sprites\\recipe_book\\page_backward_highlighted.png"
+ },
+ {
+  "pack": "saturn_theme_inventory",
+  "packName": "Saturn theme: inventory",
+  "sprite": "gui/sprites/recipe_book/page_forward",
+  "size": "12x17",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_inventory\\assets\\saturn_theme_inventory\\textures\\gui\\sprites\\recipe_book\\page_forward.png"
+ },
+ {
+  "pack": "saturn_theme_inventory",
+  "packName": "Saturn theme: inventory",
+  "sprite": "gui/sprites/recipe_book/page_forward_highlighted",
+  "size": "12x17",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_inventory\\assets\\saturn_theme_inventory\\textures\\gui\\sprites\\recipe_book\\page_forward_highlighted.png"
+ },
+ {
+  "pack": "saturn_theme_inventory",
+  "packName": "Saturn theme: inventory",
+  "sprite": "gui/sprites/recipe_book/filter_enabled",
+  "size": "26x16",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_inventory\\assets\\saturn_theme_inventory\\textures\\gui\\sprites\\recipe_book\\filter_enabled.png"
+ },
+ {
+  "pack": "saturn_theme_inventory",
+  "packName": "Saturn theme: inventory",
+  "sprite": "gui/sprites/recipe_book/filter_disabled",
+  "size": "26x16",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_inventory\\assets\\saturn_theme_inventory\\textures\\gui\\sprites\\recipe_book\\filter_disabled.png"
+ },
+ {
+  "pack": "saturn_theme_inventory",
+  "packName": "Saturn theme: inventory",
+  "sprite": "gui/sprites/recipe_book/slot_craftable",
+  "size": "25x25",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_inventory\\assets\\saturn_theme_inventory\\textures\\gui\\sprites\\recipe_book\\slot_craftable.png"
+ },
+ {
+  "pack": "saturn_theme_inventory",
+  "packName": "Saturn theme: inventory",
+  "sprite": "gui/sprites/recipe_book/slot_uncraftable",
+  "size": "25x25",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_inventory\\assets\\saturn_theme_inventory\\textures\\gui\\sprites\\recipe_book\\slot_uncraftable.png"
+ },
+ {
+  "pack": "saturn_theme_inventory",
+  "packName": "Saturn theme: inventory",
+  "sprite": "gui/sprites/container/slot/helmet",
+  "size": "16x16",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_inventory\\assets\\saturn_theme_inventory\\textures\\gui\\sprites\\container\\slot\\helmet.png"
+ },
+ {
+  "pack": "saturn_theme_inventory",
+  "packName": "Saturn theme: inventory",
+  "sprite": "gui/sprites/container/slot/chestplate",
+  "size": "16x16",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_inventory\\assets\\saturn_theme_inventory\\textures\\gui\\sprites\\container\\slot\\chestplate.png"
+ },
+ {
+  "pack": "saturn_theme_inventory",
+  "packName": "Saturn theme: inventory",
+  "sprite": "gui/sprites/container/slot/leggings",
+  "size": "16x16",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_inventory\\assets\\saturn_theme_inventory\\textures\\gui\\sprites\\container\\slot\\leggings.png"
+ },
+ {
+  "pack": "saturn_theme_inventory",
+  "packName": "Saturn theme: inventory",
+  "sprite": "gui/sprites/container/slot/boots",
+  "size": "16x16",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_inventory\\assets\\saturn_theme_inventory\\textures\\gui\\sprites\\container\\slot\\boots.png"
+ },
+ {
+  "pack": "saturn_theme_inventory",
+  "packName": "Saturn theme: inventory",
+  "sprite": "gui/sprites/container/slot/sword",
+  "size": "16x16",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_inventory\\assets\\saturn_theme_inventory\\textures\\gui\\sprites\\container\\slot\\sword.png"
+ },
+ {
+  "pack": "saturn_theme_inventory",
+  "packName": "Saturn theme: inventory",
+  "sprite": "gui/sprites/container/slot/pickaxe",
+  "size": "16x16",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_inventory\\assets\\saturn_theme_inventory\\textures\\gui\\sprites\\container\\slot\\pickaxe.png"
+ },
+ {
+  "pack": "saturn_theme_inventory",
+  "packName": "Saturn theme: inventory",
+  "sprite": "gui/sprites/container/slot/axe",
+  "size": "16x16",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_inventory\\assets\\saturn_theme_inventory\\textures\\gui\\sprites\\container\\slot\\axe.png"
+ },
+ {
+  "pack": "saturn_theme_inventory",
+  "packName": "Saturn theme: inventory",
+  "sprite": "gui/sprites/container/slot/shovel",
+  "size": "16x16",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_inventory\\assets\\saturn_theme_inventory\\textures\\gui\\sprites\\container\\slot\\shovel.png"
+ },
+ {
+  "pack": "saturn_theme_inventory",
+  "packName": "Saturn theme: inventory",
+  "sprite": "gui/sprites/container/slot/hoe",
+  "size": "16x16",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_inventory\\assets\\saturn_theme_inventory\\textures\\gui\\sprites\\container\\slot\\hoe.png"
+ },
+ {
+  "pack": "saturn_theme_inventory",
+  "packName": "Saturn theme: inventory",
+  "sprite": "gui/sprites/container/slot/spear",
+  "size": "16x16",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_inventory\\assets\\saturn_theme_inventory\\textures\\gui\\sprites\\container\\slot\\spear.png"
+ },
+ {
+  "pack": "saturn_theme_inventory",
+  "packName": "Saturn theme: inventory",
+  "sprite": "gui/sprites/container/slot/shield",
+  "size": "16x16",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_inventory\\assets\\saturn_theme_inventory\\textures\\gui\\sprites\\container\\slot\\shield.png"
+ },
+ {
+  "pack": "saturn_theme_inventory",
+  "packName": "Saturn theme: inventory",
+  "sprite": "gui/sprites/container/slot/saddle",
+  "size": "16x16",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_inventory\\assets\\saturn_theme_inventory\\textures\\gui\\sprites\\container\\slot\\saddle.png"
+ },
+ {
+  "pack": "saturn_theme_inventory",
+  "packName": "Saturn theme: inventory",
+  "sprite": "gui/sprites/container/slot/potion",
+  "size": "16x16",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_inventory\\assets\\saturn_theme_inventory\\textures\\gui\\sprites\\container\\slot\\potion.png"
+ },
+ {
+  "pack": "saturn_theme_inventory",
+  "packName": "Saturn theme: inventory",
+  "sprite": "gui/sprites/container/anvil/text_field",
+  "size": "110x16",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_inventory\\assets\\saturn_theme_inventory\\textures\\gui\\sprites\\container\\anvil\\text_field.png"
+ },
+ {
+  "pack": "saturn_theme_inventory",
+  "packName": "Saturn theme: inventory",
+  "sprite": "gui/sprites/container/anvil/text_field_disabled",
+  "size": "110x16",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_inventory\\assets\\saturn_theme_inventory\\textures\\gui\\sprites\\container\\anvil\\text_field_disabled.png"
+ },
+ {
+  "pack": "saturn_theme_inventory",
+  "packName": "Saturn theme: inventory",
+  "sprite": "gui/sprites/container/anvil/error",
+  "size": "28x21",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_inventory\\assets\\saturn_theme_inventory\\textures\\gui\\sprites\\container\\anvil\\error.png"
+ },
+ {
+  "pack": "saturn_theme_inventory",
+  "packName": "Saturn theme: inventory",
+  "sprite": "gui/sprites/container/beacon/button",
+  "size": "22x22",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_inventory\\assets\\saturn_theme_inventory\\textures\\gui\\sprites\\container\\beacon\\button.png"
+ },
+ {
+  "pack": "saturn_theme_inventory",
+  "packName": "Saturn theme: inventory",
+  "sprite": "gui/sprites/container/beacon/button_highlighted",
+  "size": "22x22",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_inventory\\assets\\saturn_theme_inventory\\textures\\gui\\sprites\\container\\beacon\\button_highlighted.png"
+ },
+ {
+  "pack": "saturn_theme_inventory",
+  "packName": "Saturn theme: inventory",
+  "sprite": "gui/sprites/container/beacon/button_selected",
+  "size": "22x22",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_inventory\\assets\\saturn_theme_inventory\\textures\\gui\\sprites\\container\\beacon\\button_selected.png"
+ },
+ {
+  "pack": "saturn_theme_inventory",
+  "packName": "Saturn theme: inventory",
+  "sprite": "gui/sprites/container/beacon/button_disabled",
+  "size": "22x22",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_inventory\\assets\\saturn_theme_inventory\\textures\\gui\\sprites\\container\\beacon\\button_disabled.png"
+ },
+ {
+  "pack": "saturn_theme_inventory",
+  "packName": "Saturn theme: inventory",
+  "sprite": "gui/container/inventory",
+  "size": "256x256",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_inventory\\assets\\saturn_theme_inventory\\textures\\gui\\container\\inventory.png"
+ },
+ {
+  "pack": "saturn_theme_inventory",
+  "packName": "Saturn theme: inventory",
+  "sprite": "gui/container/crafting_table",
+  "size": "256x256",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_inventory\\assets\\saturn_theme_inventory\\textures\\gui\\container\\crafting_table.png"
+ },
+ {
+  "pack": "saturn_theme_inventory",
+  "packName": "Saturn theme: inventory",
+  "sprite": "gui/container/crafter",
+  "size": "256x256",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_inventory\\assets\\saturn_theme_inventory\\textures\\gui\\container\\crafter.png"
+ },
+ {
+  "pack": "saturn_theme_inventory",
+  "packName": "Saturn theme: inventory",
+  "sprite": "gui/container/furnace",
+  "size": "256x256",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_inventory\\assets\\saturn_theme_inventory\\textures\\gui\\container\\furnace.png"
+ },
+ {
+  "pack": "saturn_theme_inventory",
+  "packName": "Saturn theme: inventory",
+  "sprite": "gui/container/blast_furnace",
+  "size": "256x256",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_inventory\\assets\\saturn_theme_inventory\\textures\\gui\\container\\blast_furnace.png"
+ },
+ {
+  "pack": "saturn_theme_inventory",
+  "packName": "Saturn theme: inventory",
+  "sprite": "gui/container/smoker",
+  "size": "256x256",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_inventory\\assets\\saturn_theme_inventory\\textures\\gui\\container\\smoker.png"
+ },
+ {
+  "pack": "saturn_theme_inventory",
+  "packName": "Saturn theme: inventory",
+  "sprite": "gui/container/anvil",
+  "size": "256x256",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_inventory\\assets\\saturn_theme_inventory\\textures\\gui\\container\\anvil.png"
+ },
+ {
+  "pack": "saturn_theme_inventory",
+  "packName": "Saturn theme: inventory",
+  "sprite": "gui/container/grindstone",
+  "size": "256x256",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_inventory\\assets\\saturn_theme_inventory\\textures\\gui\\container\\grindstone.png"
+ },
+ {
+  "pack": "saturn_theme_inventory",
+  "packName": "Saturn theme: inventory",
+  "sprite": "gui/container/smithing",
+  "size": "256x256",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_inventory\\assets\\saturn_theme_inventory\\textures\\gui\\container\\smithing.png"
+ },
+ {
+  "pack": "saturn_theme_inventory",
+  "packName": "Saturn theme: inventory",
+  "sprite": "gui/container/stonecutter",
+  "size": "256x256",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_inventory\\assets\\saturn_theme_inventory\\textures\\gui\\container\\stonecutter.png"
+ },
+ {
+  "pack": "saturn_theme_inventory",
+  "packName": "Saturn theme: inventory",
+  "sprite": "gui/container/loom",
+  "size": "256x256",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_inventory\\assets\\saturn_theme_inventory\\textures\\gui\\container\\loom.png"
+ },
+ {
+  "pack": "saturn_theme_inventory",
+  "packName": "Saturn theme: inventory",
+  "sprite": "gui/container/cartography_table",
+  "size": "256x256",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_inventory\\assets\\saturn_theme_inventory\\textures\\gui\\container\\cartography_table.png"
+ },
+ {
+  "pack": "saturn_theme_inventory",
+  "packName": "Saturn theme: inventory",
+  "sprite": "gui/container/enchanting_table",
+  "size": "256x256",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_inventory\\assets\\saturn_theme_inventory\\textures\\gui\\container\\enchanting_table.png"
+ },
+ {
+  "pack": "saturn_theme_inventory",
+  "packName": "Saturn theme: inventory",
+  "sprite": "gui/container/brewing_stand",
+  "size": "256x256",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_inventory\\assets\\saturn_theme_inventory\\textures\\gui\\container\\brewing_stand.png"
+ },
+ {
+  "pack": "saturn_theme_inventory",
+  "packName": "Saturn theme: inventory",
+  "sprite": "gui/container/dispenser",
+  "size": "256x256",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_inventory\\assets\\saturn_theme_inventory\\textures\\gui\\container\\dispenser.png"
+ },
+ {
+  "pack": "saturn_theme_inventory",
+  "packName": "Saturn theme: inventory",
+  "sprite": "gui/container/horse",
+  "size": "256x256",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_inventory\\assets\\saturn_theme_inventory\\textures\\gui\\container\\horse.png"
+ },
+ {
+  "pack": "saturn_theme_inventory",
+  "packName": "Saturn theme: inventory",
+  "sprite": "gui/container/nautilus",
+  "size": "256x256",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_inventory\\assets\\saturn_theme_inventory\\textures\\gui\\container\\nautilus.png"
+ },
+ {
+  "pack": "saturn_theme_inventory",
+  "packName": "Saturn theme: inventory",
+  "sprite": "gui/container/hopper",
+  "size": "256x256",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_inventory\\assets\\saturn_theme_inventory\\textures\\gui\\container\\hopper.png"
+ },
+ {
+  "pack": "saturn_theme_inventory",
+  "packName": "Saturn theme: inventory",
+  "sprite": "gui/container/shulker_box",
+  "size": "256x256",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_inventory\\assets\\saturn_theme_inventory\\textures\\gui\\container\\shulker_box.png"
+ },
+ {
+  "pack": "saturn_theme_inventory",
+  "packName": "Saturn theme: inventory",
+  "sprite": "gui/container/beacon",
+  "size": "256x256",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_inventory\\assets\\saturn_theme_inventory\\textures\\gui\\container\\beacon.png"
+ },
+ {
+  "pack": "saturn_theme_inventory",
+  "packName": "Saturn theme: inventory",
+  "sprite": "gui/container/villager",
+  "size": "512x256",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_inventory\\assets\\saturn_theme_inventory\\textures\\gui\\container\\villager.png"
+ },
+ {
+  "pack": "saturn_theme_inventory",
+  "packName": "Saturn theme: inventory",
+  "sprite": "gui/container/generic_54",
+  "size": "256x256",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_inventory\\assets\\saturn_theme_inventory\\textures\\gui\\container\\generic_54.png"
+ },
+ {
+  "pack": "saturn_theme_inventory",
+  "packName": "Saturn theme: inventory",
+  "sprite": "gui/container/gamemode_switcher",
+  "size": "128x128",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_inventory\\assets\\saturn_theme_inventory\\textures\\gui\\container\\gamemode_switcher.png"
+ },
+ {
+  "pack": "saturn_theme_inventory",
+  "packName": "Saturn theme: inventory",
+  "sprite": "gui/container/creative_inventory/tab_items",
+  "size": "256x256",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_inventory\\assets\\saturn_theme_inventory\\textures\\gui\\container\\creative_inventory\\tab_items.png"
+ },
+ {
+  "pack": "saturn_theme_inventory",
+  "packName": "Saturn theme: inventory",
+  "sprite": "gui/container/creative_inventory/tab_inventory",
+  "size": "256x256",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_inventory\\assets\\saturn_theme_inventory\\textures\\gui\\container\\creative_inventory\\tab_inventory.png"
+ },
+ {
+  "pack": "saturn_theme_inventory",
+  "packName": "Saturn theme: inventory",
+  "sprite": "gui/container/creative_inventory/tab_item_search",
+  "size": "256x256",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_inventory\\assets\\saturn_theme_inventory\\textures\\gui\\container\\creative_inventory\\tab_item_search.png"
+ },
+ {
+  "pack": "saturn_theme_credits",
+  "packName": "Saturn theme: records",
+  "sprite": "misc/credits_vignette",
+  "size": "256x256",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_credits\\assets\\saturn_theme_credits\\textures\\misc\\credits_vignette.png"
+ },
+ {
+  "pack": "saturn_theme_credits",
+  "packName": "Saturn theme: records",
+  "sprite": "gui/sprites/statistics/header",
+  "size": "18x18",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_credits\\assets\\saturn_theme_credits\\textures\\gui\\sprites\\statistics\\header.png"
+ },
+ {
+  "pack": "saturn_theme_credits",
+  "packName": "Saturn theme: records",
+  "sprite": "gui/sprites/statistics/block_mined",
+  "size": "18x18",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_credits\\assets\\saturn_theme_credits\\textures\\gui\\sprites\\statistics\\block_mined.png"
+ },
+ {
+  "pack": "saturn_theme_credits",
+  "packName": "Saturn theme: records",
+  "sprite": "gui/sprites/statistics/item_used",
+  "size": "18x18",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_credits\\assets\\saturn_theme_credits\\textures\\gui\\sprites\\statistics\\item_used.png"
+ },
+ {
+  "pack": "saturn_theme_credits",
+  "packName": "Saturn theme: records",
+  "sprite": "gui/sprites/statistics/item_picked_up",
+  "size": "18x18",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_credits\\assets\\saturn_theme_credits\\textures\\gui\\sprites\\statistics\\item_picked_up.png"
+ },
+ {
+  "pack": "saturn_theme_credits",
+  "packName": "Saturn theme: records",
+  "sprite": "gui/sprites/statistics/item_dropped",
+  "size": "18x18",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_credits\\assets\\saturn_theme_credits\\textures\\gui\\sprites\\statistics\\item_dropped.png"
+ },
+ {
+  "pack": "saturn_theme_credits",
+  "packName": "Saturn theme: records",
+  "sprite": "gui/sprites/statistics/item_crafted",
+  "size": "18x18",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_credits\\assets\\saturn_theme_credits\\textures\\gui\\sprites\\statistics\\item_crafted.png"
+ },
+ {
+  "pack": "saturn_theme_credits",
+  "packName": "Saturn theme: records",
+  "sprite": "gui/sprites/statistics/item_broken",
+  "size": "18x18",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_credits\\assets\\saturn_theme_credits\\textures\\gui\\sprites\\statistics\\item_broken.png"
+ },
+ {
+  "pack": "saturn_theme_credits",
+  "packName": "Saturn theme: records",
+  "sprite": "gui/sprites/statistics/sort_up",
+  "size": "18x18",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_credits\\assets\\saturn_theme_credits\\textures\\gui\\sprites\\statistics\\sort_up.png"
+ },
+ {
+  "pack": "saturn_theme_credits",
+  "packName": "Saturn theme: records",
+  "sprite": "gui/sprites/statistics/sort_down",
+  "size": "18x18",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_credits\\assets\\saturn_theme_credits\\textures\\gui\\sprites\\statistics\\sort_down.png"
+ },
+ {
+  "pack": "saturn_theme_credits",
+  "packName": "Saturn theme: records",
+  "sprite": "gui/sprites/pause_menu/bug",
+  "size": "13x13",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_credits\\assets\\saturn_theme_credits\\textures\\gui\\sprites\\pause_menu\\bug.png"
+ },
+ {
+  "pack": "saturn_theme_credits",
+  "packName": "Saturn theme: records",
+  "sprite": "gui/sprites/pause_menu/player_reporting",
+  "size": "15x14",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_credits\\assets\\saturn_theme_credits\\textures\\gui\\sprites\\pause_menu\\player_reporting.png"
+ },
+ {
+  "pack": "saturn_theme_credits",
+  "packName": "Saturn theme: records",
+  "sprite": "gui/sprites/pause_menu/social_interactions",
+  "size": "20x20",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_credits\\assets\\saturn_theme_credits\\textures\\gui\\sprites\\pause_menu\\social_interactions.png"
+ },
+ {
+  "pack": "saturn_theme_credits",
+  "packName": "Saturn theme: records",
+  "sprite": "gui/sprites/advancements/box_obtained",
+  "size": "200x26",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_credits\\assets\\saturn_theme_credits\\textures\\gui\\sprites\\advancements\\box_obtained.png"
+ },
+ {
+  "pack": "saturn_theme_credits",
+  "packName": "Saturn theme: records",
+  "sprite": "gui/sprites/advancements/box_unobtained",
+  "size": "200x26",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_credits\\assets\\saturn_theme_credits\\textures\\gui\\sprites\\advancements\\box_unobtained.png"
+ },
+ {
+  "pack": "saturn_theme_credits",
+  "packName": "Saturn theme: records",
+  "sprite": "gui/sprites/advancements/title_box",
+  "size": "200x26",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_credits\\assets\\saturn_theme_credits\\textures\\gui\\sprites\\advancements\\title_box.png"
+ },
+ {
+  "pack": "saturn_theme_credits",
+  "packName": "Saturn theme: records",
+  "sprite": "gui/sprites/advancements/task_frame_obtained",
+  "size": "26x26",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_credits\\assets\\saturn_theme_credits\\textures\\gui\\sprites\\advancements\\task_frame_obtained.png"
+ },
+ {
+  "pack": "saturn_theme_credits",
+  "packName": "Saturn theme: records",
+  "sprite": "gui/sprites/advancements/task_frame_unobtained",
+  "size": "26x26",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_credits\\assets\\saturn_theme_credits\\textures\\gui\\sprites\\advancements\\task_frame_unobtained.png"
+ },
+ {
+  "pack": "saturn_theme_credits",
+  "packName": "Saturn theme: records",
+  "sprite": "gui/sprites/advancements/goal_frame_obtained",
+  "size": "26x26",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_credits\\assets\\saturn_theme_credits\\textures\\gui\\sprites\\advancements\\goal_frame_obtained.png"
+ },
+ {
+  "pack": "saturn_theme_credits",
+  "packName": "Saturn theme: records",
+  "sprite": "gui/sprites/advancements/goal_frame_unobtained",
+  "size": "26x26",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_credits\\assets\\saturn_theme_credits\\textures\\gui\\sprites\\advancements\\goal_frame_unobtained.png"
+ },
+ {
+  "pack": "saturn_theme_credits",
+  "packName": "Saturn theme: records",
+  "sprite": "gui/sprites/advancements/challenge_frame_obtained",
+  "size": "26x26",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_credits\\assets\\saturn_theme_credits\\textures\\gui\\sprites\\advancements\\challenge_frame_obtained.png"
+ },
+ {
+  "pack": "saturn_theme_credits",
+  "packName": "Saturn theme: records",
+  "sprite": "gui/sprites/advancements/challenge_frame_unobtained",
+  "size": "26x26",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_credits\\assets\\saturn_theme_credits\\textures\\gui\\sprites\\advancements\\challenge_frame_unobtained.png"
+ },
+ {
+  "pack": "saturn_theme_credits",
+  "packName": "Saturn theme: records",
+  "sprite": "gui/sprites/icon/info",
+  "size": "20x20",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_credits\\assets\\saturn_theme_credits\\textures\\gui\\sprites\\icon\\info.png"
+ },
+ {
+  "pack": "saturn_theme_credits",
+  "packName": "Saturn theme: records",
+  "sprite": "gui/sprites/icon/language",
+  "size": "15x15",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_credits\\assets\\saturn_theme_credits\\textures\\gui\\sprites\\icon\\language.png"
+ },
+ {
+  "pack": "saturn_theme_credits",
+  "packName": "Saturn theme: records",
+  "sprite": "gui/sprites/icon/accessibility",
+  "size": "15x15",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_credits\\assets\\saturn_theme_credits\\textures\\gui\\sprites\\icon\\accessibility.png"
+ },
+ {
+  "pack": "saturn_theme_credits",
+  "packName": "Saturn theme: records",
+  "sprite": "gui/sprites/icon/checkmark",
+  "size": "9x8",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_credits\\assets\\saturn_theme_credits\\textures\\gui\\sprites\\icon\\checkmark.png"
+ },
+ {
+  "pack": "saturn_theme_credits",
+  "packName": "Saturn theme: records",
+  "sprite": "gui/sprites/icon/link",
+  "size": "15x15",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_credits\\assets\\saturn_theme_credits\\textures\\gui\\sprites\\icon\\link.png"
+ },
+ {
+  "pack": "saturn_theme_credits",
+  "packName": "Saturn theme: records",
+  "sprite": "gui/sprites/icon/link_highlighted",
+  "size": "15x15",
+  "file": "C:\\Users\\Gaming Center\\Documents\\New folder\\MC-SMP\\rust-port\\design\\theme-mod\\packs\\saturn_theme_credits\\assets\\saturn_theme_credits\\textures\\gui\\sprites\\icon\\link_highlighted.png"
+ }
+]

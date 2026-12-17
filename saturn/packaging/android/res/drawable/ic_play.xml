@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Play, outline only, matching the line weight of the navigation marks. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="@color/shadow_silver"
+        android:strokeWidth="1.7"
+        android:strokeLineJoin="round"
+        android:pathData="M8.5,5.2 L18.8,12 L8.5,18.8 Z" />
+</vector>

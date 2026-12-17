@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  The bar along the bottom that holds the destinations. Flat, one step above the
+  page, with a hairline on top: nothing glows and nothing gradients, because the
+  shape of the thing is what tells you it is the navigation.
+-->
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
+    <solid android:color="@color/shadow_panel" />
+</shape>
